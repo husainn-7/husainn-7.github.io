@@ -1559,22 +1559,40 @@ a:focus-visible {
 /* ================= EARLIER WORK ================= */
 
 .archive-grid {
-
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-direction: column;
     gap: 20px;
-
+    max-width: 720px;
 }
 
 .archive-card {
+    width: 100%;
+    max-width: 620px;
+    min-height: auto;
+    padding: 28px 32px;
+}
 
-    padding: 28px;
+.archive-card h3 {
+    font-size: 42px;
+    line-height: 1.05;
+    margin-bottom: 16px;
+}
 
-    background: var(--surface);
-    border: 1px solid var(--border);
+.archive-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 420px;
+}
 
-    transition: var(--transition);
+.archive-card .archive-code,
+.archive-card .section-index {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
 
+.archive-card a {
+    font-size: 13px;
+    letter-spacing: 2px;
 }
 
 .archive-card:hover {
@@ -2724,4 +2742,52 @@ body {
 .contact-links a[href^="tel:"] {
     white-space: nowrap;
     letter-spacing: 0.5px;
+}
+/* EXTRA WORK — ACADEMIC PROJECTS */
+
+.extra-work-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.extra-work-item {
+    padding: 32px 0;
+    border-bottom: 1px solid #292929;
+}
+
+.extra-work-item:first-child {
+    padding-top: 10px;
+}
+
+.extra-work-item:last-child {
+    border-bottom: none;
+}
+
+.extra-work-item .section-index {
+    color: #c5a36a;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.extra-work-item h3 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #eeeeee;
+    margin-bottom: 12px;
+}
+
+.extra-work-item > p:not(.section-index) {
+    color: #999999;
+    font-size: 15px;
+    line-height: 1.85;
+    max-width: 900px;
+    margin-bottom: 20px;
+}
+
+.extra-work-item .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 }

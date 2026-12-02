@@ -396,6 +396,112 @@
        five projects and their specifications.
        ========================================== */
 
+    projects.push(...[
+    {
+        "id": "mylaw-rag",
+        "code": "M01",
+        "name": "MYLAW-RAG",
+        "category": "Legal Intelligence & RAG",
+        "filters": [
+            "ai"
+        ],
+        "mini": true,
+        "description": "Legal information retrieval and question answering research using Malaysian legislation.",
+        "overview": "A focused RAG research system evaluating semantic retrieval, reranking and citation-aware answer generation. The public Streamlit demo provides retrieval; generation is evaluated offline.",
+        "cover": "architecture.svg",
+        "tags": [
+            "Python",
+            "FAISS",
+            "MiniLM",
+            "RAG",
+            "Streamlit",
+            "Pytest"
+        ],
+        "highlight": "478 indexed legal sections",
+        "features": [
+            "Legal document processing and indexing",
+            "Semantic retrieval with FAISS",
+            "Cross-encoder reranking",
+            "Retrieval configuration evaluation",
+            "Offline answer generation and citation validation"
+        ],
+        "metrics": [
+            {
+                "value": "478",
+                "label": "Indexed legal sections"
+            },
+            {
+                "value": "85",
+                "label": "Evaluation questions"
+            },
+            {
+                "value": "85%",
+                "label": "Top-3 hit rate on answerable questions"
+            },
+            {
+                "value": "46",
+                "label": "Documented automated tests"
+            }
+        ],
+        "screenshots": [
+            "architecture.svg"
+        ],
+        "limitation": "Research prototype, not legal advice. Evaluation is limited to the selected legislation and questions. Public demo supports retrieval only.",
+        "repository": "https://github.com/husainn-7/mylaw-rag",
+        "demo": "https://malaysian-law-rag.streamlit.app"
+    },
+    {
+        "id": "mylaw-serve",
+        "code": "M02",
+        "name": "MYLAW-SERVE",
+        "category": "ML Inference Engineering",
+        "filters": [
+            "ai"
+        ],
+        "mini": true,
+        "description": "Model-serving and benchmarking experiments comparing CPU, GPU and ONNX inference configurations.",
+        "overview": "A FastAPI-based serving and benchmarking system investigating latency, memory consumption and retrieval quality across inference backends.",
+        "cover": "architecture.svg",
+        "tags": [
+            "Python",
+            "FastAPI",
+            "PyTorch",
+            "ONNX Runtime",
+            "INT8",
+            "CUDA",
+            "Pytest"
+        ],
+        "highlight": "176 ms median T4 GPU query latency",
+        "features": [
+            "Semantic search API",
+            "Embedding and reranking endpoints",
+            "Health endpoint",
+            "PyTorch and ONNX benchmarking",
+            "INT8 quantization experiments",
+            "CPU and GPU latency evaluation"
+        ],
+        "metrics": [
+            {
+                "value": "176 ms",
+                "label": "Median T4 GPU query latency"
+            },
+            {
+                "value": "79",
+                "label": "Retrieval evaluation questions"
+            },
+            {
+                "value": "43",
+                "label": "Documented automated tests"
+            }
+        ],
+        "screenshots": [
+            "architecture.svg"
+        ],
+        "limitation": "CPU and GPU results were measured in different Colab hardware and sessions. ONNX and INT8 did not establish a clear end-to-end CPU speedup. Results are configuration-specific.",
+        "repository": "https://github.com/husainn-7/mylaw-serve"
+    }
+]);
+
     window.PORTFOLIO_PROJECTS = projects;
 
 
@@ -605,10 +711,7 @@
     function renderProjects(filter = "all") {
 
         const selected = projects.filter(project =>
-
-            filter === "all" ||
-            project.filters.includes(filter)
-
+            !project.mini && (filter === "all" || project.filters.includes(filter))
         );
 
         grid.replaceChildren(
@@ -996,5 +1099,7 @@
     /* ================= INITIALIZATION ================= */
 
     renderProjects();
+    const miniGrid = document.getElementById("mini-project-grid");
+    if (miniGrid) miniGrid.replaceChildren(...projects.filter(p => p.mini).map(createCard));
 
 })();

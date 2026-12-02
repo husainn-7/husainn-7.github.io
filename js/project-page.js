@@ -85,45 +85,61 @@
 
     const architecture = {
 
-        atlas: [
-            "Research Interface",
-            "Agent Workflows",
-            "Information Retrieval",
-            "Evidence Inspection"
-        ],
+    atlas: [
+        "Research Interface",
+        "Agent Workflows",
+        "Information Retrieval",
+        "Evidence Inspection"
+    ],
 
-        sentinel: [
-            "Security Inputs",
-            "Analysis Engines",
-            "Machine Learning",
-            "Analytical Reports"
-        ],
+    sentinel: [
+        "Security Inputs",
+        "Analysis Engines",
+        "Machine Learning",
+        "Analytical Reports"
+    ],
 
-        oracle: [
-            "Dataset Ingestion",
-            "Feature Engineering",
-            "Machine Learning",
-            "Forecasting and Explainability",
-            "Model Registry"
-        ],
+    oracle: [
+        "Dataset Ingestion",
+        "Feature Engineering",
+        "Machine Learning",
+        "Forecasting and Explainability",
+        "Model Registry"
+    ],
 
-        argus: [
-            "Visual Inputs",
-            "YOLO Detection",
-            "Tracking and CLIP Analysis",
-            "Spatial Intelligence",
-            "Reports and Storage"
-        ],
+    argus: [
+        "Visual Inputs",
+        "YOLO Detection",
+        "Tracking and CLIP Analysis",
+        "Spatial Intelligence",
+        "Reports and Storage"
+    ],
 
-        vigilante: [
-            "Simulation Environment",
-            "Autonomous Agents",
-            "Pathfinding and Replanning",
-            "Monte Carlo and Q-Learning",
-            "Analytical Dashboard"
-        ]
+    vigilante: [
+        "Simulation Environment",
+        "Autonomous Agents",
+        "Pathfinding and Replanning",
+        "Monte Carlo and Q-Learning",
+        "Analytical Dashboard"
+    ],
 
-    };
+    "mylaw-rag": [
+        "Legal Document Processing",
+        "Embeddings and FAISS Retrieval",
+        "Cross-Encoder Reranking",
+        "Offline Answer Generation",
+        "Citation and Retrieval Evaluation"
+    ],
+
+    "mylaw-serve": [
+        "FastAPI Request",
+        "Embedding and Semantic Search",
+        "PyTorch and ONNX Inference",
+        "CPU and GPU Execution",
+        "Performance Benchmarking"
+    ]
+
+};
 
 
     const workflow =
