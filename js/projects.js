@@ -502,6 +502,116 @@
     }
 ]);
 
+projects.push({
+
+    id: "cortex",
+    code: "M03",
+    name: "CORTEX",
+    mini: true,
+
+    category: "Transformer Language Modelling",
+    filters: ["ai"],
+
+    description:
+        "A miniature decoder-only transformer trained from scratch, implementing custom causal self-attention, autoregressive text generation and quantitative language model evaluation.",
+
+    overview:
+        "CORTEX investigates the fundamental architecture behind generative language models. The 116,289-parameter model was trained from randomly initialized weights on the Tiny Shakespeare corpus using CPU-only computation, without pretrained models or external AI APIs.",
+
+    cover: "learning_curves.png",
+
+    tags: [
+        "Python",
+        "PyTorch",
+        "Transformers",
+        "Deep Learning",
+        "NLP",
+        "Self-Attention"
+    ],
+
+    highlight: "116,289 trainable parameters",
+
+    features: [
+        "Reversible character-level tokenization",
+        "Custom scaled dot-product self-attention",
+        "Causal attention masking",
+        "Four attention heads",
+        "Two transformer decoder blocks",
+        "Learned positional embeddings",
+        "GELU feed-forward networks",
+        "Residual connections and layer normalization",
+        "AdamW optimization and gradient clipping",
+        "Autoregressive text generation",
+        "Temperature-controlled sampling",
+        "Validation-based checkpoint selection",
+        "Quantitative model evaluation",
+        "Automated architecture and causality testing"
+    ],
+
+    metrics: [
+
+        {
+            value: "116,289",
+            label: "Trainable parameters"
+        },
+
+        {
+            value: "5,000",
+            label: "Optimization steps"
+        },
+
+        {
+            value: "42%",
+            label: "Validation next-character accuracy"
+        },
+
+        {
+            value: "7.0688",
+            label: "Evaluated validation perplexity"
+        },
+
+        {
+            value: "53.29%",
+            label: "Training-time validation loss reduction"
+        },
+
+        {
+            value: "89.38%",
+            label: "Training-time perplexity reduction"
+        },
+
+        {
+            value: "173.55",
+            label: "Characters/s at temperature 0.8"
+        },
+
+        {
+            value: "25/25",
+            label: "Automated tests passed"
+        },
+
+        {
+            value: "12m 29s",
+            label: "CPU training duration"
+        }
+
+    ],
+
+    screenshots: [
+        "learning_curves.png",
+        "perplexity.png"
+    ],
+
+    limitation:
+        "CORTEX is an experimental character-level language model trained on a single literary corpus. Generated text is not consistently grammatically coherent. Evaluation uses sampled positions from the existing validation partition, not an independent external test dataset. Throughput measurements are hardware-dependent single-run observations.",
+
+    repository:
+        "https://github.com/husainn-7/cortex"
+
+});
+
+
+
     window.PORTFOLIO_PROJECTS = projects;
 
 

@@ -142,6 +142,21 @@
 };
 
 
+architecture.cortex = [
+
+    "Character-Level Tokenization",
+
+    "Token and Positional Embeddings",
+
+    "Causal Multi-Head Self-Attention",
+
+    "Transformer Decoder Blocks",
+
+    "Next-Character Prediction"
+
+];
+
+
     const workflow =
         architecture[project.id] || [];
 
@@ -198,7 +213,7 @@
                         href="#gallery"
                         class="button button-secondary">
 
-                        APPLICATION GALLERY
+                        ${project.mini ? "TECHNICAL GALLERY" : "APPLICATION GALLERY"}
 
                     </a>
 
@@ -212,7 +227,7 @@
 
                     <span>${project.name}</span>
 
-                    <span>APPLICATION PREVIEW</span>
+                    <span>${project.mini ? "TECHNICAL PREVIEW" : "APPLICATION PREVIEW"}</span>
 
                 </div>
 
@@ -363,7 +378,9 @@
 
                 <p class="section-description">
 
-                    Actual application screenshots.
+                    ${project.mini
+    ? "Architecture diagrams and experimental results."
+    : "Actual application screenshots."}
                     Select an image to view it in full size.
 
                 </p>
