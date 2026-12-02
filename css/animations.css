@@ -1,0 +1,374 @@
+
+/* ==========================================
+   BATCOMPUTER — CINEMATIC ANIMATION ENGINE
+   ========================================== */
+
+
+/* EMBLEM INITIALIZATION */
+
+@keyframes emblemReveal {
+    0% {
+        opacity: 0;
+        transform: scale(0.92);
+        filter: blur(8px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+    }
+}
+
+.boot-emblem {
+    animation: emblemReveal 1.1s ease-out both;
+}
+
+
+/* SYSTEM TEXT REVEAL */
+
+@keyframes textReveal {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.boot-content h1 {
+    animation: textReveal 0.8s ease-out both;
+    animation-delay: 0.2s;
+}
+
+.boot-log {
+    animation: textReveal 0.25s ease-out both;
+}
+
+
+/* BOOT SCREEN EXIT */
+
+.boot-screen {
+    opacity: 1;
+    transition: opacity 0.55s ease;
+}
+
+.boot-screen.boot-complete {
+    opacity: 0;
+    pointer-events: none;
+}
+
+body.boot-active {
+    overflow: hidden;
+}
+
+
+/* SYSTEM STATUS PULSE */
+
+@keyframes statusPulse {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(197,163,106,0.3);
+    }
+
+    50% {
+        box-shadow: 0 0 14px rgba(197,163,106,0.7);
+    }
+}
+
+.status-dot {
+    animation: statusPulse 3s infinite ease-in-out;
+}
+
+
+/* HERO ENTRANCE */
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body.site-ready .hero-label {
+    animation: heroReveal 0.7s ease both;
+}
+
+body.site-ready .hero-eyebrow {
+    animation: heroReveal 0.7s 0.1s ease both;
+}
+
+body.site-ready .hero h1 {
+    animation: heroReveal 0.9s 0.2s ease both;
+}
+
+body.site-ready .hero-divider {
+    animation: heroReveal 0.7s 0.3s ease both;
+}
+
+body.site-ready .hero h2 {
+    animation: heroReveal 0.7s 0.4s ease both;
+}
+
+body.site-ready .hero-description {
+    animation: heroReveal 0.7s 0.5s ease both;
+}
+
+body.site-ready .hero-actions {
+    animation: heroReveal 0.7s 0.6s ease both;
+}
+
+
+/* SECTION SCROLL REVEAL */
+
+.reveal {
+    opacity: 1;
+    transform: none;
+}
+
+.reveal.reveal-pending {
+    opacity: 0;
+    transform: translateY(24px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.reveal.reveal-pending.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* PROJECT SCANNING EFFECT */
+
+.project-visual::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -30%;
+
+    height: 30%;
+
+    background: linear-gradient(
+        transparent,
+        rgba(197,163,106,0.05),
+        rgba(197,163,106,0.13),
+        transparent
+    );
+
+    opacity: 0;
+    pointer-events: none;
+}
+
+@keyframes projectScan {
+    from {
+        top: -30%;
+    }
+
+    to {
+        top: 100%;
+    }
+}
+
+.project-card:hover .project-visual::after {
+    opacity: 1;
+    animation: projectScan 1.8s linear infinite;
+}
+
+
+/* BUTTON LIGHT SWEEP */
+
+.button-primary {
+    position: relative;
+    overflow: hidden;
+}
+
+.button-primary::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.23),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    transition: left 0.65s ease;
+    pointer-events: none;
+}
+
+.button-primary:hover::before {
+    left: 150%;
+}
+
+
+/* SCROLL INDICATOR */
+
+@keyframes scrollFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(5px);
+    }
+}
+
+.scroll-indicator span:last-child {
+    animation: scrollFloat 2s ease-in-out infinite;
+}
+
+
+/* DOSSIER ENTRANCE */
+
+@keyframes dossierReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.project-dialog[open] {
+    animation: dossierReveal 0.25s ease-out both;
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal.reveal-pending {
+        opacity: 1;
+        transform: none;
+    }
+
+    .project-visual::after {
+        display: none;
+    }
+}
+
+/* ==========================================
+   MINIMAL CINEMATIC INTRODUCTION
+   ========================================== */
+
+.boot-content {
+
+    text-align: center;
+
+}
+
+.boot-content .boot-emblem {
+
+    width: 170px;
+    margin-bottom: 30px;
+
+    color: #a5a5a5;
+
+    animation: emblemReveal 0.8s ease-out both;
+
+}
+
+.boot-content .intro-name {
+
+    font-family: var(--heading);
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    font-weight: 500;
+    letter-spacing: 0.18em;
+
+    color: #dddddd;
+
+}
+
+.intro-subtitle {
+
+    margin-top: 12px;
+
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+
+    color: #929292;
+
+    animation: textReveal 0.7s ease both;
+
+}
+
+.intro-progress {
+
+    width: 110px;
+    height: 2px;
+
+    background: #252525;
+
+    margin: 30px auto 0;
+
+    overflow: hidden;
+
+}
+
+.intro-progress div {
+
+    height: 100%;
+    width: 100%;
+
+    background: var(--gold);
+
+    transform-origin: left;
+
+    animation: introLoading 1.2s linear both;
+
+}
+
+@keyframes introLoading {
+
+    from {
+
+        transform: scaleX(0);
+
+    }
+
+    to {
+
+        transform: scaleX(1);
+
+    }
+
+}
+
+.boot-screen {
+
+    transition: opacity 0.4s ease;
+
+}

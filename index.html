@@ -1,318 +1,950 @@
-<!-- ============================================================
-     HUSSAIN MUNTAHA — PERSONAL SITE  (sleek + skills, themes, projects)
-     Anything after a 👇 is yours to change.
-     Save → Commit → refresh your live site.
-     ============================================================ -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hussain Muntaha</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-  <style>
-    /* ---- DARK THEME (default) ---- */
-    :root {
-      --bg:      #0A0A0C;
-      --surface: #121215;
-      --border:  #222227;
-      --text:    #ECECEE;
-      --muted:   #82828C;
-      --faint:   #5A5A63;
-      --coral:   #FF6B5C;
-      --amber:   #FFC857;
-      --grad:    linear-gradient(100deg, var(--coral), var(--amber));
-    }
-    /* ---- LIGHT THEME ---- */
-    html.light {
-      --bg:      #F7F6F3;
-      --surface: #FFFFFF;
-      --border:  #E4E1DA;
-      --text:    #16161A;
-      --muted:   #6A6A72;
-      --faint:   #A2A29A;
-    }
+    <meta name="description"
+          content="Hussain Muntaha - Computer Science and Artificial Intelligence portfolio.">
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    <meta name="theme-color" content="#050505">
 
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: "Inter", system-ui, sans-serif;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-      transition: background-color 0.4s ease, color 0.4s ease;
-    }
+    <title>Hussain Muntaha | Intelligence & Engineering</title>
 
-    .progress { position: fixed; top: 0; left: 0; height: 2px; width: 0%; background: var(--grad); z-index: 50; transition: width 0.1s linear; }
-    .aura { position: fixed; top: -200px; right: -150px; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(255,107,92,0.10), transparent 65%); pointer-events: none; z-index: 0; }
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-    .wrap { max-width: 760px; margin: 0 auto; padding: 0 28px; position: relative; z-index: 1; }
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
-    .mono { font-family: "JetBrains Mono", monospace; font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+          rel="stylesheet">
 
-    /* header */
-    header { display: flex; align-items: center; justify-content: space-between; padding: 34px 0; }
-    .mark { font-family: "Space Grotesk", sans-serif; font-weight: 500; font-size: 1.05rem; letter-spacing: 0.04em; }
-    .nav-area { display: flex; align-items: center; gap: 26px; }
-    nav { display: flex; gap: 26px; }
-    nav a { font-family: "JetBrains Mono", monospace; font-size: 0.78rem; letter-spacing: 0.05em; color: var(--muted); text-decoration: none; transition: color 0.2s; }
-    nav a:hover, nav a:focus-visible { color: var(--text); }
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
 
-    /* theme toggle */
-    .toggle {
-      display: grid; place-items: center; width: 38px; height: 38px;
-      border: 1px solid var(--border); border-radius: 10px; background: transparent;
-      cursor: pointer; color: var(--text); transition: border-color 0.2s, background 0.2s;
-    }
-    .toggle:hover { border-color: var(--muted); }
-    .toggle svg { width: 17px; height: 17px; }
-    .toggle .moon { display: block; }
-    .toggle .sun  { display: none; }
-    html.light .toggle .moon { display: none; }
-    html.light .toggle .sun  { display: block; }
-
-    /* hero */
-    .hero { padding: 90px 0 110px; }
-    .status { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 30px; }
-    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 10px var(--amber); }
-    .hero h1 { font-family: "Space Grotesk", sans-serif; font-weight: 300; font-size: clamp(3.2rem, 11vw, 6.2rem); line-height: 1.02; letter-spacing: -0.035em; margin-bottom: 26px; }
-    .hero h1 .accent { font-weight: 500; background: var(--grad); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
-    .tagline { font-size: clamp(1.05rem, 2.2vw, 1.3rem); color: var(--muted); max-width: 460px; margin-bottom: 42px; }
-    .actions { display: flex; gap: 26px; align-items: center; flex-wrap: wrap; }
-    .link-arrow { font-family: "Space Grotesk", sans-serif; font-weight: 500; font-size: 1rem; color: var(--text); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: gap 0.2s, color 0.2s; }
-    .link-arrow .arr { transition: transform 0.2s; color: var(--coral); }
-    .link-arrow:hover .arr, .link-arrow:focus-visible .arr { transform: translateX(4px); }
-    .link-ghost { color: var(--muted); }
-    .link-ghost:hover, .link-ghost:focus-visible { color: var(--text); }
-
-    /* sections */
-    .section { padding: 64px 0; border-top: 1px solid var(--border); }
-    .section-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 32px; }
-    .section-head .idx { color: var(--coral); }
-    .section h2 { font-family: "Space Grotesk", sans-serif; font-weight: 400; font-size: clamp(1.7rem, 4vw, 2.4rem); letter-spacing: -0.02em; }
-    .lead { color: var(--muted); font-size: 1.1rem; max-width: 580px; }
-    .lead strong { color: var(--text); font-weight: 500; }
-
-    /* skills */
-    .skills { display: flex; flex-direction: column; gap: 4px; }
-    .skill-row { display: grid; grid-template-columns: 140px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--border); align-items: center; }
-    .skill-row:last-child { border-bottom: none; }
-    .skill-row .cat { padding-top: 2px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .tag { font-family: "Space Grotesk", sans-serif; font-weight: 500; font-size: 0.9rem; padding: 6px 14px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); }
-    .tag.hl { border-color: var(--coral); color: var(--coral); }
-
-    /* work */
-    .projects { display: flex; flex-direction: column; }
-    .project { display: grid; grid-template-columns: 60px 1fr auto; gap: 22px; align-items: start; padding: 26px 0; border-bottom: 1px solid var(--border); text-decoration: none; color: var(--text); transition: padding-left 0.25s; }
-    .project:hover, .project:focus-visible { padding-left: 8px; }
-    .project:last-child { border-bottom: none; }
-    .project .num { font-family: "JetBrains Mono", monospace; color: var(--faint); font-size: 0.9rem; padding-top: 4px; }
-    .project h3 { font-family: "Space Grotesk", sans-serif; font-weight: 500; font-size: 1.22rem; margin-bottom: 4px; }
-    .project p { color: var(--muted); font-size: 0.97rem; }
-    .project .go { color: var(--faint); font-size: 1.3rem; padding-top: 2px; transition: color 0.2s, transform 0.2s; }
-    .project:hover .go, .project:focus-visible .go { color: var(--coral); transform: translateX(3px); }
-
-    /* contact */
-    .socials { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
-    .socials a { font-family: "Space Grotesk", sans-serif; font-weight: 500; font-size: 0.95rem; padding: 11px 22px; border: 1px solid var(--border); border-radius: 10px; color: var(--text); text-decoration: none; transition: border-color 0.2s, background 0.2s, transform 0.2s; }
-    .socials a:hover, .socials a:focus-visible { border-color: var(--coral); background: rgba(255,107,92,0.06); transform: translateY(-2px); }
-
-    footer { padding: 54px 0 70px; border-top: 1px solid var(--border); margin-top: 64px; }
-    footer .mono { color: var(--faint); }
-
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .reveal.in { opacity: 1; transform: none; }
-
-    @media (prefers-reduced-motion: reduce) {
-      * { scroll-behavior: auto; }
-      .aura { display: none; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .project, .link-arrow .arr, .project .go, .socials a { transition: none; }
-    }
-    :focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; border-radius: 4px; }
-
-    @media (max-width: 560px) {
-      .nav-area { gap: 14px; }
-      nav { gap: 14px; }
-      .hero { padding: 64px 0 90px; }
-      .project { grid-template-columns: 40px 1fr auto; gap: 14px; }
-      .skill-row { grid-template-columns: 1fr; gap: 10px; }
-    }
-  </style>
 </head>
 
 <body>
-  <div class="progress" id="progress"></div>
-  <div class="aura"></div>
 
-  <div class="wrap">
-    <header>
-      <div class="mark">HM</div>
-      <div class="nav-area">
-        <nav>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#work">Work</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <button class="toggle" id="theme" aria-label="Toggle light and dark mode">
-          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
-        </button>
-      </div>
+    <!-- SYSTEM INITIALIZATION -->
+
+    <div id="boot-screen"
+         class="boot-screen"
+         hidden>
+
+        <div class="boot-content">
+
+            <svg class="boot-emblem"
+                 viewBox="0 0 320 130"
+                 aria-hidden="true">
+
+                <path d="
+                    M5 15
+                    L85 35
+                    L125 18
+                    L137 48
+                    L148 40
+                    L150 18
+                    L160 32
+                    L170 18
+                    L172 40
+                    L183 48
+                    L195 18
+                    L235 35
+                    L315 15
+                    L270 76
+                    L228 65
+                    L190 105
+                    L177 88
+                    L160 125
+                    L143 88
+                    L130 105
+                    L92 65
+                    L50 76
+                    Z"
+                    fill="currentColor"/>
+
+            </svg>
+
+            <p class="system-label">
+                PERSONAL INTELLIGENCE ARCHIVE
+            </p>
+
+            <h1>BATCOMPUTER</h1>
+
+            <p class="boot-version">
+                SYSTEM INTERFACE // V1.0
+            </p>
+
+            <div id="boot-logs"
+                 class="boot-logs">
+            </div>
+
+            <div class="boot-progress">
+                <div id="boot-progress-bar"></div>
+            </div>
+
+            <div class="boot-footer">
+
+                <span id="boot-status">
+                    INITIALIZING
+                </span>
+
+                <span id="boot-percentage">
+                    0%
+                </span>
+
+            </div>
+
+            <button id="skip-boot"
+                    class="skip-button">
+                Skip initialization
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ATMOSPHERIC BACKGROUND -->
+
+    <div class="background-grid"
+         aria-hidden="true"></div>
+
+    <div class="background-glow"
+         aria-hidden="true"></div>
+
+    <div class="noise-overlay"
+         aria-hidden="true"></div>
+
+    <div id="scroll-progress"
+         class="scroll-progress"></div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <div class="navigation-container">
+
+            <a href="#home"
+               class="brand"
+               aria-label="Portfolio home">
+
+                <svg viewBox="0 0 320 130"
+                     class="brand-emblem"
+                     aria-hidden="true">
+
+                    <path d="
+                        M5 15
+                        L85 35
+                        L125 18
+                        L137 48
+                        L148 40
+                        L150 18
+                        L160 32
+                        L170 18
+                        L172 40
+                        L183 48
+                        L195 18
+                        L235 35
+                        L315 15
+                        L270 76
+                        L228 65
+                        L190 105
+                        L177 88
+                        L160 125
+                        L143 88
+                        L130 105
+                        L92 65
+                        L50 76
+                        Z"
+                        fill="currentColor"/>
+
+                </svg>
+
+                <span>HM<span class="gold">.</span></span>
+
+            </a>
+
+            <nav id="navigation"
+                 class="navigation"
+                 aria-label="Main navigation">
+
+                <a href="#home">Home</a>
+                <a href="#identity">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#arsenal">Skills</a>
+                <a href="#timeline">Journey</a>
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+            <div class="navigation-status">
+
+                <span class="status-dot"></span>
+
+                <span>PORTFOLIO</span>
+
+            </div>
+
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
     </header>
 
-    <!-- ===================== HERO ===================== -->
-    <section class="hero">
-      <div class="status">
-        <span class="dot"></span>
-        <!-- 👇 CHANGE -->
-        <span class="mono">2nd-year AI student</span>
-      </div>
-      <!-- 👇 CHANGE: keep one word in <span class="accent"> for the gradient -->
-      <h1>Hussain <span class="accent">Muntaha</span></h1>
-      <!-- 👇 CHANGE -->
-      <p class="tagline">It's my first time trying GitHub — and this is where it begins.</p>
-      <div class="actions">
-        <a class="link-arrow" href="#work">See my work <span class="arr">&rarr;</span></a>
-        <a class="link-arrow link-ghost" href="https://github.com/husainn-7" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </section>
 
-    <!-- ===================== ABOUT ===================== -->
-    <section class="section reveal" id="about">
-      <div class="section-head"><span class="mono idx">01</span><span class="mono">About</span></div>
-      <h2 style="margin-bottom:20px;">2nd-year Artificial Intelligence student at Asia Pacific University, Malaysia.</h2>
-      <!-- 👇 CHANGE -->
-      <p class="lead">I started my coding journey two years ago with <strong>Python</strong>.
-        Honestly, I didn't understand much at the beginning &mdash; but once you get a grip,
-        things start to fall into place.</p>
-    </section>
+    <main>
 
-    <!-- ===================== SKILLS ===================== -->
-    <section class="section reveal" id="skills">
-      <div class="section-head"><span class="mono idx">02</span><span class="mono">Skills</span></div>
-      <!-- 👇 CHANGE any tags below to match what you know / are learning -->
-      <div class="skills">
-        <div class="skill-row">
-          <span class="mono cat">Languages</span>
-          <div class="tags">
-            <span class="tag hl">Python</span>
-          </div>
+        <!-- HERO / IDENTITY -->
+
+        <section id="home"
+                 class="hero">
+
+            <div class="hero-background"
+                 aria-hidden="true"></div>
+
+            <div class="hero-content">
+
+                <div class="system-label hero-label">
+
+                    <span class="status-dot"></span>
+
+                    PERSONAL ENGINEERING ARCHIVE
+
+                </div>
+
+                <p class="hero-eyebrow">
+                    COMPUTER SCIENCE / ARTIFICIAL INTELLIGENCE
+                </p>
+
+                <h1>
+                    HUSSAIN
+                    <span>MUNTAHA</span>
+                </h1>
+
+                <div class="hero-divider"></div>
+
+                <h2>
+                    Building Intelligent Systems.
+                </h2>
+
+                <p class="hero-description">
+
+                    Computer Science student specializing
+                    in Artificial Intelligence, exploring
+                    machine learning, autonomous systems,
+                    computer vision and cybersecurity.
+
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#projects"
+                       class="button button-primary">
+
+                        EXPLORE PROJECTS
+
+                        <span aria-hidden="true">
+                            &#8594;
+                        </span>
+
+                    </a>
+
+                    <a href="https://github.com/husainn-7"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="button button-secondary">
+
+                        GITHUB PROFILE
+
+                    </a>
+
+                
+                    <a href="assets/documents/Hussain_Muntaha_Resume.pdf" class="button button-secondary" download>DOWNLOAD CV &#8595;</a>
+                </div>
+
+            </div>
+
+            <div class="hero-coordinate">
+
+                <span>BASED IN</span>
+
+                <strong>
+                    KUALA LUMPUR, MALAYSIA
+                </strong>
+
+                <span id="system-clock">
+                    --:--:--
+                </span>
+
+            </div>
+
+            <a href="#identity"
+               class="scroll-indicator"
+               aria-label="Scroll to about section">
+
+                <span>SCROLL TO EXPLORE</span>
+
+                <span>&#8595;</span>
+
+            </a>
+
+        </section>
+
+
+        <!-- PROJECT METRICS -->
+
+        <section class="statistics"
+                 aria-label="Selected project statistics">
+
+            <div class="statistic">
+
+                <strong>05</strong>
+
+                <span>FLAGSHIP AI PROJECTS</span>
+
+            </div>
+
+            <div class="statistic">
+
+                <strong>800</strong>
+
+                <span>SIMULATION TRIALS</span>
+
+            </div>
+
+            <div class="statistic">
+
+                <strong>3,000</strong>
+
+                <span>RL TRAINING EPISODES</span>
+
+            </div>
+
+            <div class="statistic">
+
+                <strong>20/20</strong>
+
+                <span>VIGILANTE TESTS PASSED</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section id="identity"
+                 class="section container">
+
+            <div class="section-heading reveal">
+
+                <p class="section-index">
+                    01 / IDENTITY
+                </p>
+
+                <h2>About Me<span>.</span></h2>
+
+                <div class="section-line"></div>
+
+            </div>
+
+            <div class="identity-grid">
+
+                <div class="identity-description reveal">
+
+                    <h3>
+                        Curiosity into intelligence.
+                    </h3>
+
+                    <p>
+
+                        I am a Computer Science student
+                        specializing in Artificial Intelligence
+                        at Asia Pacific University in Malaysia.
+
+                    </p>
+
+                    <p>
+
+                        My interests lie in understanding
+                        how intelligent systems perceive
+                        their environments, process information,
+                        make decisions and adapt to change.
+
+                    </p>
+
+                    <p>
+
+                        Through independent projects,
+                        I explore applied machine learning,
+                        autonomous navigation, cybersecurity,
+                        computer vision and local language models.
+
+                    </p>
+
+                    <p>
+
+                        My current focus is strengthening
+                        my theoretical foundations and
+                        practical engineering capabilities
+                        through continuous experimentation
+                        and independent learning.
+
+                    </p>
+
+                </div>
+
+                <div class="identity-panel reveal">
+
+                    <div class="panel-heading">
+                        PROFESSIONAL PROFILE
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>NAME</span>
+
+                        <strong>
+                            Hussain Muntaha
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>FIELD</span>
+
+                        <strong>
+                            Computer Science
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>SPECIALIZATION</span>
+
+                        <strong>
+                            Artificial Intelligence
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>INSTITUTION</span>
+
+                        <strong>
+                            Asia Pacific University
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>LOCATION</span>
+
+                        <strong>
+                            Kuala Lumpur, Malaysia
+                        </strong>
+
+                    </div>
+
+                    <div class="panel-status">
+
+                        <span class="status-dot"></span>
+
+                        CONTINUOUS LEARNING
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FLAGSHIP PROJECTS -->
+
+        <section id="projects"
+                 class="section container">
+
+            <div class="section-heading reveal">
+
+                <p class="section-index">
+                    02 / PROJECT ARCHIVE
+                </p>
+
+                <h2>
+                    Featured Projects<span>.</span>
+                </h2>
+
+                <p class="section-description">
+
+                    A collection of independent AI
+                    engineering projects exploring different
+                    domains of computational intelligence.
+
+                </p>
+
+                <div class="section-line"></div>
+
+            </div>
+
+            <div class="project-toolbar">
+
+                <span class="system-label">
+                    FLAGSHIP SYSTEMS // 05
+                </span>
+
+                <div class="project-filters"
+                     aria-label="Filter projects">
+
+                    <button class="filter-button active"
+                            data-filter="all"
+                            aria-pressed="true">
+                        ALL
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="ai"
+                            aria-pressed="false">
+                        AI
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="security"
+                            aria-pressed="false">
+                        SECURITY
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="vision"
+                            aria-pressed="false">
+                        VISION
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="simulation"
+                            aria-pressed="false">
+                        SIMULATION
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div id="project-grid"
+                 class="project-grid">
+
+                <!-- Generated by js/projects.js -->
+
+                <noscript>
+                    <p>
+                        Explore my projects on
+                        <a href="https://github.com/husainn-7">
+                            GitHub
+                        </a>.
+                    </p>
+                </noscript>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT DOSSIER -->
+
+        <dialog id="project-dialog"
+                class="project-dialog"
+                aria-labelledby="dialog-title">
+
+            <button id="close-dialog"
+                    class="close-dialog"
+                    aria-label="Close project details">
+
+                &times;
+
+            </button>
+
+            <div id="dialog-content"></div>
+
+        </dialog>
+
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section id="arsenal"
+                 class="section container">
+
+            <div class="section-heading reveal">
+
+                <p class="section-index">
+                    03 / TECHNICAL SKILLS
+                </p>
+
+                <h2>Capabilities<span>.</span></h2>
+
+                <p class="section-description">
+
+                    Technologies, concepts and tools
+                    explored through academic work and
+                    independent development.
+
+                </p>
+
+                <div class="section-line"></div>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-index">01</span>
+
+                    <h3>Programming Languages</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>C++</span>
+                        <span>C#</span>
+                        <span>SQL</span>
+                        <span>R</span>
+
+                    </div>
+
+                </article>
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-index">02</span>
+
+                    <h3>Artificial Intelligence</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Machine Learning</span>
+                        <span>Reinforcement Learning</span>
+                        <span>Computer Vision</span>
+                        <span>Local LLMs</span>
+                        <span>Intelligent Agents</span>
+
+                    </div>
+
+                </article>
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-index">03</span>
+
+                    <h3>Algorithms & Intelligence</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Data Structures</span>
+                        <span>A* Search</span>
+                        <span>Dijkstra</span>
+                        <span>Q-Learning</span>
+                        <span>Monte Carlo Simulation</span>
+
+                    </div>
+
+                </article>
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-index">04</span>
+
+                    <h3>Libraries & Frameworks</h3>
+
+                    <div class="skill-tags">
+
+                        <span>NumPy</span>
+                        <span>Pandas</span>
+                        <span>Scikit-learn</span>
+                        <span>OpenCV</span>
+                        <span>YOLO</span>
+                        <span>Pygame</span>
+                        <span>Tkinter</span>
+
+                    </div>
+
+                </article>
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-index">05</span>
+
+                    <h3>Development Tools</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>VS Code</span>
+                        <span>Ollama</span>
+                        <span>Linux</span>
+                        <span>Pytest</span>
+
+                    </div>
+
+                </article>
+
+                <article class="skill-panel reveal">
+
+                    <span class="skill-index">06</span>
+
+                    <h3>Software Engineering</h3>
+
+                    <div class="skill-tags">
+
+                        <span>Object-Oriented Programming</span>
+                        <span>Modular Architecture</span>
+                        <span>Database Systems</span>
+                        <span>Automated Testing</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION AND JOURNEY -->
+
+        <section id="timeline" class="section container">
+    <div class="section-heading reveal">
+        <p class="section-index">04 / PROFESSIONAL DEVELOPMENT</p>
+        <h2>Experience &amp; Education<span>.</span></h2>
+        <div class="section-line"></div>
+    </div>
+    <div class="timeline">
+        <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">14 SEP 2026 — PRESENT (ENDS 1 JAN 2027)</div>
+            <div class="timeline-content">
+                <h3>APU SPARK</h3>
+                <p class="timeline-role">Project Management Intern</p>
+                <p>Supported Corporate Training content planning through social media ideas focused on professional development and upskilling.</p>
+            </div>
+        </article>
+        <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2026</div>
+            <div class="timeline-content">
+                <h3>Independent AI Projects</h3>
+                <p class="timeline-role">Applied AI &amp; Software Engineering</p>
+                <p>Atlas, Sentinel, Oracle, Argus and Vigilante explore research intelligence, cybersecurity, forecasting, computer vision and autonomous simulation.</p>
+            </div>
+        </article>
+        <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2024 — PRESENT (EXPECTED 2027)</div>
+            <div class="timeline-content">
+                <h3>Asia Pacific University</h3>
+                <p class="timeline-role">BSc (Hons) Computer Science (Artificial Intelligence)</p>
+                <p>Kuala Lumpur, Malaysia</p>
+            </div>
+        </article>
+        <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">SCHOOL EDUCATION</div>
+            <div class="timeline-content">
+                <h3>St. Joseph&#39;s School</h3>
+                <p>Kashmir</p>
+            </div>
+        </article>
+        <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">SCHOOL EDUCATION</div>
+            <div class="timeline-content">
+                <h3>SRM Welkin</h3>
+                <p>Kashmir</p>
+            </div>
+        </article>
+        <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">CURRENT FOCUS</div>
+            <div class="timeline-content">
+                <h3>Continuous Learning</h3>
+                <p>Independent study of machine learning, generative AI, deep learning and core software engineering concepts.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+        <!-- EARLIER PROJECTS -->
+
+        <section id="archive"
+                 class="section container">
+
+            <div class="section-heading reveal">
+
+                <p class="section-index">
+                    05 / DEVELOPMENT ARCHIVE
+                </p>
+
+                <h2>Earlier Work<span>.</span></h2>
+
+                <div class="section-line"></div>
+
+            </div>
+
+            <div class="archive-grid">
+
+                <a class="archive-card reveal"
+                   href="https://husainn-7.github.io/calorietracker.github.io/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span>ARCHIVE / 001</span>
+
+                    <h3>Calorie Tracker</h3>
+
+                    <p>
+                        Meal logging and daily calorie tracking.
+                    </p>
+
+                    <span class="archive-link">
+                        OPEN APPLICATION &#8599;
+                    </span>
+
+                </a>
+
+                <a class="archive-card reveal"
+                   href="https://husainn-7.github.io/wordclock.github.io/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span>ARCHIVE / 002</span>
+
+                    <h3>World Clock</h3>
+
+                    <p>
+                        Live time across international cities.
+                    </p>
+
+                    <span class="archive-link">
+                        OPEN APPLICATION &#8599;
+                    </span>
+
+                </a>
+
+                <a class="archive-card reveal"
+                   href="https://husainn-7.github.io/weathermood.github.io/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span>ARCHIVE / 003</span>
+
+                    <h3>Weather Mood</h3>
+
+                    <p>
+                        Weather-based mood visualization.
+                    </p>
+
+                    <span class="archive-link">
+                        OPEN APPLICATION &#8599;
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="section container contact-section">
+    <div class="section-heading reveal">
+        <p class="section-index">06 / CONTACT</p>
+        <h2>Let&#39;s Connect<span>.</span></h2>
+        <div class="section-line"></div>
+    </div>
+    <div class="contact-content reveal">
+        <h3>Let&#39;s build something meaningful.</h3>
+        <p>Open to professional connections, technical discussions, collaborative projects and opportunities in AI and software engineering.</p>
+        <div class="contact-links">
+            <a href="https://github.com/husainn-7" target="_blank" rel="noopener noreferrer"><span>01</span> GITHUB <span>&#8599;</span></a>
+            <a href="tel:+60147645062"><span>02</span> +60-147645062 <span>&#8599;</span></a>
+            <a href="mailto:hussainmuntaha34@gmail.com"><span>03</span> EMAIL <span>&#8599;</span></a>
         </div>
-        <div class="skill-row">
-          <span class="mono cat">Web</span>
-          <div class="tags">
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <span class="mono cat">Tools</span>
-          <div class="tags">
-            <span class="tag">Git</span>
-            <span class="tag">GitHub</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <span class="mono cat">Focus</span>
-          <div class="tags">
-            <span class="tag">Artificial Intelligence</span>
-            <span class="tag">Machine Learning</span>
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
+</section>
 
-    <!-- ===================== WORK ===================== -->
-    <section class="section reveal" id="work">
-      <div class="section-head"><span class="mono idx">03</span><span class="mono">Work</span></div>
-      <div class="projects">
-        <!-- 👇 CHANGE each project: title, description, link (href) -->
-        <a class="project" href="https://github.com/husainn-7/husainn-7.github.io" target="_blank" rel="noopener">
-          <span class="num">001</span>
-          <span>
-            <h3>This Website</h3>
-            <p>My personal site — built from scratch and hosted live on GitHub Pages.</p>
-          </span>
-          <span class="go">&rarr;</span>
-        </a>
-        <a class="project" href="https://husainn-7.github.io/calorietracker.github.io/" target="_blank" rel="noopener">
-  <span class="num">002</span>
-  <span>
-    <h3>Calorie Tracker</h3>
-    <p>A tool to log meals and track daily calorie intake.</p>
-  </span>
-  <span class="go">&rarr;</span>
-</a>
-        <a class="project" href="https://husainn-7.github.io/wordclock.github.io/" target="_blank" rel="noopener">
-  <span class="num">003</span>
-  <span>
-    <h3>World Clock</h3>
-    <p>A functional clock showing live time across different cities around the world.</p>
-  </span>
-  <span class="go">&rarr;</span>
-</a>
-           <a class="project" href="https://husainn-7.github.io/weathermood.github.io/" target="_blank" rel="noopener">
-  <span class="num">004</span>
-  <span>
-    <h3>Weather Mood</h3>
-    <p>Shows the current weather and matches it to a mood or vibe.</p>
-  </span>
-  <span class="go">&rarr;</span>
-</a>
-      </div>
-    </section>
+    </main>
 
-    <!-- ===================== CONTACT ===================== -->
-    <section class="section reveal" id="contact">
-      <div class="section-head"><span class="mono idx">04</span><span class="mono">Contact</span></div>
-      <h2 style="margin-bottom:14px;">Let's connect.</h2>
-      <p class="lead">Always open to a conversation &mdash; find me around the web.</p>
-      <div class="socials">
-        <!-- 👇 CHANGE -->
-        <a href="https://github.com/husainn-7" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:hussainnn0007@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/husainn7" target="_blank" rel="noopener">LinkedIn</a>
-           <a href="https://www.instagram.com/husainnm.7" target="_blank" rel="noopener">Instagram</a>
-  <a href="tel:+60147645062">Call</a>
-      </div>
-    </section>
 
-    <footer>
-      <span class="mono">Hussain Muntaha &mdash; built &amp; shipped, 2026</span>
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <h3>
+                    HM<span class="gold">.</span>
+                </h3>
+
+                <p>
+                    INTELLIGENCE THROUGH ENGINEERING
+                </p>
+
+            </div>
+
+            <div class="footer-status">
+
+                <span class="status-dot"></span>
+
+                ENGINEERING PORTFOLIO
+
+            </div>
+
+            <div class="footer-copyright">
+
+                &copy; 2026 Hussain Muntaha
+
+            </div>
+
+        </div>
+
     </footer>
-  </div>
 
-  <script>
-    // theme toggle (in-memory)
-    document.getElementById("theme").addEventListener("click", () => {
-      document.documentElement.classList.toggle("light");
-    });
 
-    // scroll progress bar
-    const bar = document.getElementById("progress");
-    const onScroll = () => {
-      const h = document.documentElement;
-      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
-      bar.style.width = pct + "%";
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
+    <!-- JAVASCRIPT MODULES -->
 
-    // fade-in on scroll
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add("in"); });
-    }, { threshold: 0.12 });
-    document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-  </script>
+    <script src="js/projects.js" defer></script>
+    <script src="js/boot.js" defer></script>
+    <script src="js/main.js" defer></script>
+
 </body>
 </html>

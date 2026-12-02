@@ -1,0 +1,1000 @@
+
+/* ==========================================
+   PORTFOLIO — ENGINEERING PROJECT ARCHIVE
+   Version 2.0
+   ========================================== */
+
+(function () {
+
+    "use strict";
+
+    const projects = [
+
+        /* ================= ATLAS AI ================= */
+
+        {
+            id: "atlas",
+            code: "001",
+            name: "ATLAS AI",
+            category: "Research Intelligence",
+            filters: ["ai"],
+
+            description:
+                "An AI research platform combining agent-based workflows, information retrieval and evidence-oriented analysis.",
+
+            overview:
+                "Atlas explores how intelligent agents can organize research workflows, retrieve relevant information and present supporting evidence through an integrated application interface.",
+
+            cover: "dashboard.png",
+
+            tags: [
+                "Python",
+                "AI Agents",
+                "Retrieval",
+                "Research"
+            ],
+
+            highlight: "Agent-based research workflows",
+
+            features: [
+                "Integrated research dashboard",
+                "Agent-based research workflows",
+                "Information retrieval interface",
+                "Evidence inspection",
+                "Research result visualization"
+            ],
+
+            metrics: [
+                {
+                    value: "05",
+                    label: "Documented interface previews"
+                }
+            ],
+
+            screenshots: [
+                "dashboard.png",
+                "agents.png",
+                "research.png",
+                "retrieval.png",
+                "evidence.png"
+            ],
+
+            limitation:
+                "Research outputs and retrieved evidence require independent verification.",
+
+            repository:
+                "https://github.com/husainn-7/atlas-ai"
+        },
+
+
+        /* ================= SENTINEL AI ================= */
+
+        {
+            id: "sentinel",
+            code: "002",
+            name: "SENTINEL AI",
+            category: "Cybersecurity Intelligence",
+            filters: ["ai", "security"],
+
+            description:
+                "A cybersecurity intelligence platform combining phishing analysis, security log inspection, machine learning anomaly detection and local AI assistance.",
+
+            overview:
+                "Sentinel combines deterministic cybersecurity analysis with machine learning and local language-model assistance to identify potentially suspicious activity and provide structured analytical findings.",
+
+            cover: "overview.png",
+
+            tags: [
+                "Python",
+                "Machine Learning",
+                "Cybersecurity",
+                "Ollama"
+            ],
+
+            highlight: "Hybrid threat analysis",
+
+            features: [
+                "Phishing message and URL analysis",
+                "Security log inspection",
+                "Authentication anomaly analysis",
+                "Brute-force pattern detection",
+                "Machine learning anomaly detection",
+                "Local AI analytical assistance",
+                "Historical analysis interface"
+            ],
+
+            metrics: [
+                {
+                    value: "ML",
+                    label: "Anomaly detection"
+                },
+                {
+                    value: "Local",
+                    label: "AI assistance"
+                }
+            ],
+
+            screenshots: [
+                "overview.png",
+                "phishing-analysis.png",
+                "security-logs.png",
+                "ml-anomalies.png",
+                "ai-assistant.png",
+                "history.png",
+                "settings.png"
+            ],
+
+            limitation:
+                "Security findings represent analytical indicators and require human verification. The system is not a substitute for a validated enterprise security platform.",
+
+            repository:
+                "https://github.com/husainn-7/sentinel-ai"
+        },
+
+
+        /* ================= ORACLE AI ================= */
+
+        {
+            id: "oracle",
+            code: "003",
+            name: "ORACLE AI",
+            category: "Predictive Intelligence",
+            filters: ["ai"],
+
+            description:
+                "A machine learning and forecasting platform integrating predictive modelling, anomaly intelligence, explainability and persistent experiment management.",
+
+            overview:
+                "Oracle is an end-to-end predictive intelligence platform with nine integrated analytical workspaces. It supports chronological time-series evaluation, recursive forecasting, anomaly detection, model interpretation and persistent model management.",
+
+            cover: "command-centre.png",
+
+            tags: [
+                "Python",
+                "FastAPI",
+                "React",
+                "TypeScript",
+                "Scikit-learn",
+                "SQLite"
+            ],
+
+            highlight: "0.9902 held-out one-step R²",
+
+            features: [
+                "Nine integrated analytical workspaces",
+                "Time-series feature engineering",
+                "Recursive forecasting up to 168 hours",
+                "Chronological model evaluation",
+                "Prediction interval calibration",
+                "Isolation Forest and statistical anomaly detection",
+                "Global and individual prediction explainability",
+                "Persistent model registry",
+                "Real-world electricity demand evaluation"
+            ],
+
+            metrics: [
+                {
+                    value: "0.9902",
+                    label: "Held-out one-step R²"
+                },
+                {
+                    value: "60.51%",
+                    label: "One-step MAE reduction vs persistence"
+                },
+                {
+                    value: "0.9312",
+                    label: "Recursive 24-hour R²"
+                },
+                {
+                    value: "458",
+                    label: "Automated tests passed"
+                },
+                {
+                    value: "8,760",
+                    label: "Raw hourly electricity observations"
+                },
+                {
+                    value: "41.86%",
+                    label: "24-hour MAE reduction vs weekly baseline"
+                }
+            ],
+
+            screenshots: [
+                "command-centre.png",
+                "model-laboratory-results.png",
+                "forecasting-studio.png",
+                "anomaly-detection-scores.png",
+                "prediction-attribution.png",
+                "data-intelligence.png",
+                "model-registry.png",
+                "explainability.png",
+                "feature-importance.png",
+                "model-laboratory.png",
+                "model-registry-details.png",
+                "anomaly-intelligence.png",
+                "diagnostics.png",
+                "diagnostics-services.png",
+                "configuration.png",
+                "configuration-scope.png"
+            ],
+
+            limitation:
+                "Real-world evaluation covers German electricity demand for 2019. Empirical prediction interval coverage was 81.84%, below the nominal 95% target. Results do not establish generalization across countries or datasets.",
+
+            repository:
+                "https://github.com/husainn-7/oracle-ai"
+        },
+
+
+        /* ================= ARGUS AI ================= */
+
+        {
+            id: "argus",
+            code: "004",
+            name: "ARGUS AI",
+            category: "Computer Vision Intelligence",
+            filters: ["ai", "vision"],
+
+            description:
+                "A modular visual intelligence platform integrating object detection, multi-object tracking, spatial analytics, semantic classification and local AI reasoning.",
+
+            overview:
+                "Argus combines YOLO-based detection, open-vocabulary recognition, ByteTrack tracking and CLIP-based secondary classification within seven integrated graphical workspaces.",
+
+            cover: "dashboard.png",
+
+            tags: [
+                "Python",
+                "YOLO",
+                "PyTorch",
+                "OpenCV",
+                "CLIP",
+                "ByteTrack"
+            ],
+
+            highlight: "458 predefined detection labels",
+
+            features: [
+                "Standard detection across 80 COCO categories",
+                "Open-vocabulary object detection",
+                "18 configurable vocabulary profiles",
+                "Live webcam and recorded video analysis",
+                "Multi-object tracking and trajectories",
+                "Spatial heatmaps",
+                "Zone monitoring and dwell-time estimation",
+                "CLIP-based secondary classification",
+                "Evidence-based analytical reporting",
+                "Persistent SQLite session history"
+            ],
+
+            metrics: [
+                {
+                    value: "458",
+                    label: "Predefined detection labels"
+                },
+                {
+                    value: "18",
+                    label: "Vocabulary profiles"
+                },
+                {
+                    value: "07",
+                    label: "Intelligence workspaces"
+                },
+                {
+                    value: "30",
+                    label: "Automated tests passed"
+                }
+            ],
+
+            screenshots: [
+                "dashboard.png",
+                "dashboard-modules.png",
+                "deep-analysis.png",
+                "object-tracking.png",
+                "session-history.png"
+            ],
+
+            limitation:
+                "Supported vocabulary labels do not guarantee accurate recognition. Tracking IDs are temporary identifiers, model classifications may be incorrect and AI-generated recommendations require human review.",
+
+            repository:
+                "https://github.com/husainn-7/argus-ai"
+        },
+
+
+        /* ================= VIGILANTE AI ================= */
+
+        {
+            id: "vigilante",
+            code: "005",
+            name: "VIGILANTE AI",
+            category: "Autonomous Simulation",
+            filters: ["ai", "simulation"],
+
+            description:
+                "An autonomous multi-agent simulation platform integrating classical pathfinding, dynamic environmental adaptation, Monte Carlo experiments and reinforcement learning.",
+
+            overview:
+                "Vigilante investigates autonomous navigation, multi-agent coordination and probabilistic mission outcomes through a unified desktop simulation interface combining classical AI, statistical analysis and tabular reinforcement learning.",
+
+            cover: "command_center.png",
+
+            tags: [
+                "Python",
+                "NumPy",
+                "A*",
+                "Q-Learning",
+                "Monte Carlo",
+                "Pygame"
+            ],
+
+            highlight: "800 comparative simulation trials",
+
+            features: [
+                "A* and Dijkstra pathfinding",
+                "Autonomous agent navigation",
+                "Multi-agent coordination",
+                "Occupancy-aware route replanning",
+                "Dynamic environmental events",
+                "Monte Carlo comparative experiments",
+                "Wilson confidence intervals",
+                "Tabular Q-learning",
+                "Trained policy visualization",
+                "Deterministic analytics and local LLM interpretation"
+            ],
+
+            metrics: [
+                {
+                    value: "800",
+                    label: "Comparative simulation trials"
+                },
+                {
+                    value: "11,500",
+                    label: "Simulated agent instances"
+                },
+                {
+                    value: "91%",
+                    label: "Combined experimental mission success"
+                },
+                {
+                    value: "3,000",
+                    label: "RL training episodes"
+                },
+                {
+                    value: "100%",
+                    label: "Fixed-map learned path efficiency"
+                },
+                {
+                    value: "20",
+                    label: "Automated tests passed"
+                }
+            ],
+
+            screenshots: [
+                "command_center.png",
+                "single_agent.png",
+                "multi_agent.png",
+                "adaptive_simulation.png",
+                "predictive_analytics.png",
+                "reinforcement_learning.png"
+            ],
+
+            limitation:
+                "Experimental results describe selected simulated environments. Reactive planning cannot guarantee deadlock-free navigation, and the learned policy has not demonstrated generalization to unseen maps.",
+
+            repository:
+                "https://github.com/husainn-7/vigilante-ai"
+        }
+
+    ];
+
+
+    /* ==========================================
+       SHARED PROJECT DATABASE
+
+       Allows project-page.js to access all
+       five projects and their specifications.
+       ========================================== */
+
+    window.PORTFOLIO_PROJECTS = projects;
+
+
+    /* ================= DOM ELEMENTS ================= */
+
+    const grid =
+        document.getElementById("project-grid");
+
+    const dialog =
+        document.getElementById("project-dialog");
+
+    const dialogContent =
+        document.getElementById("dialog-content");
+
+    const closeButton =
+        document.getElementById("close-dialog");
+
+    const filters =
+        document.querySelectorAll(".filter-button");
+
+    let lastFocusedElement = null;
+
+    /*
+       Dedicated project pages only require
+       the shared project database.
+    */
+
+    if (!grid || !dialog || !dialogContent) {
+        return;
+    }
+
+
+    /* ================= UTILITIES ================= */
+
+    function imagePath(project, filename) {
+
+        return "assets/screenshots/" +
+            project.id + "/" + filename;
+
+    }
+
+
+    function projectPage(project) {
+
+        return "project.html?id=" +
+            encodeURIComponent(project.id);
+
+    }
+
+
+    function screenshotTitle(filename) {
+
+        return filename
+            .replace(/\.[^.]+$/, "")
+            .replace(/[-_]/g, " ")
+            .replace(/\b\w/g, char => char.toUpperCase());
+
+    }
+
+
+    /* ================= PROJECT CARDS ================= */
+
+    function createCard(project) {
+
+        const card =
+            document.createElement("article");
+
+        card.className = "project-card";
+
+        card.dataset.category =
+            project.filters.join(" ");
+
+
+        card.innerHTML = `
+
+            <div class="project-visual">
+
+                <span class="project-code">
+                    PROJECT / ${project.code}
+                </span>
+
+                <img
+                    src="${imagePath(project, project.cover)}"
+                    alt="${project.name} application dashboard"
+                    loading="lazy"
+                    decoding="async">
+
+            </div>
+
+
+            <div class="project-content">
+
+                <p class="project-category">
+
+                    ${project.category}
+
+                </p>
+
+                <h3>${project.name}</h3>
+
+                <p class="project-description">
+
+                    ${project.description}
+
+                </p>
+
+
+                <div class="project-tags">
+
+                    ${project.tags.map(tag => `
+
+                        <span>${tag}</span>
+
+                    `).join("")}
+
+                </div>
+
+
+                <div class="project-metric">
+
+                    ${project.highlight}
+
+                </div>
+
+
+                <div class="project-actions">
+
+                    <button
+                        class="dossier-button"
+                        type="button"
+                        aria-label="View details of ${project.name}">
+
+                        VIEW PROJECT &#8594;
+
+                    </button>
+
+
+                    <a
+                        class="github-link"
+                        href="${project.repository}"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        GITHUB &#8599;
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        `;
+
+
+        /* Open popup using View Project */
+
+        card.querySelector(".dossier-button")
+            .addEventListener("click", () => {
+
+                openProject(project);
+
+            });
+
+
+        /* Make the entire card clickable */
+
+        card.addEventListener("click", event => {
+
+            if (event.target.closest("a, button")) {
+
+                return;
+
+            }
+
+            openProject(project);
+
+        });
+
+
+        /* Missing image fallback */
+
+        const image = card.querySelector("img");
+
+        image.addEventListener("error", () => {
+
+            const fallback =
+                document.createElement("span");
+
+            fallback.className =
+                "project-fallback";
+
+            fallback.textContent =
+                project.name.split(" ")[0];
+
+            image.replaceWith(fallback);
+
+        }, { once: true });
+
+
+        return card;
+
+    }
+
+
+    /* ================= FILTERING ================= */
+
+    function renderProjects(filter = "all") {
+
+        const selected = projects.filter(project =>
+
+            filter === "all" ||
+            project.filters.includes(filter)
+
+        );
+
+        grid.replaceChildren(
+
+            ...selected.map(createCard)
+
+        );
+
+    }
+
+
+    /* ================= PROJECT LINKS ================= */
+
+    function renderProjectLinks(project) {
+
+        return `
+
+            <div class="hero-actions popup-actions">
+
+                <a
+                    href="${projectPage(project)}"
+                    class="button button-primary">
+
+                    EXPLORE FULL PROJECT &#8594;
+
+                </a>
+
+
+                <a
+                    href="${project.repository}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-secondary">
+
+                    VIEW GITHUB REPOSITORY &#8599;
+
+                </a>
+
+            </div>
+
+        `;
+
+    }
+
+
+    /* ================= PROJECT POPUP ================= */
+
+    function openProject(project) {
+
+        if (dialog.open) {
+            return;
+        }
+
+        lastFocusedElement =
+            document.activeElement;
+
+
+        dialogContent.innerHTML = `
+
+            <div class="dossier-heading">
+
+                <span class="system-label">
+
+                    PROJECT / ${project.code}
+
+                </span>
+
+                <h2 id="dialog-title">
+
+                    ${project.name}
+
+                </h2>
+
+                <p>
+
+                    ${project.category}
+
+                </p>
+
+            </div>
+
+
+            <img
+                class="dossier-cover"
+                src="${imagePath(project, project.cover)}"
+                alt="${project.name} application overview">
+
+
+            <!-- PROJECT OVERVIEW -->
+
+            <div class="dossier-section">
+
+                <h3>About the System</h3>
+
+                <p class="dossier-description">
+
+                    ${project.overview}
+
+                </p>
+
+            </div>
+
+
+            <!-- PRIMARY PROJECT LINKS -->
+
+            ${renderProjectLinks(project)}
+
+
+            <!-- TECHNICAL HIGHLIGHTS -->
+
+            <div class="dossier-section">
+
+                <h3>Technical Highlights</h3>
+
+                <div class="dossier-metrics">
+
+                    ${project.metrics.map(metric => `
+
+                        <div class="dossier-metric">
+
+                            <strong>
+
+                                ${metric.value}
+
+                            </strong>
+
+                            <span>
+
+                                ${metric.label}
+
+                            </span>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- CORE CAPABILITIES -->
+
+            <div class="dossier-section">
+
+                <h3>Core Capabilities</h3>
+
+                <ul>
+
+                    ${project.features.map(feature => `
+
+                        <li>${feature}</li>
+
+                    `).join("")}
+
+                </ul>
+
+            </div>
+
+
+            <!-- TECHNOLOGY STACK -->
+
+            <div class="dossier-section">
+
+                <h3>Technology Stack</h3>
+
+                <div class="skill-tags">
+
+                    ${project.tags.map(tag => `
+
+                        <span>${tag}</span>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- SCREENSHOT GALLERY -->
+
+            <div class="dossier-section">
+
+                <h3>Application Gallery</h3>
+
+                <p class="dossier-description">
+
+                    Select an image to view it in full size.
+
+                </p>
+
+                <br>
+
+                <div class="dossier-screenshots">
+
+                    ${project.screenshots.map(filename => `
+
+                        <figure>
+
+                            <a
+                                href="${imagePath(project, filename)}"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                <img
+                                    src="${imagePath(project, filename)}"
+                                    alt="${project.name} - ${screenshotTitle(filename)}"
+                                    loading="lazy"
+                                    decoding="async">
+
+                            </a>
+
+                            <figcaption>
+
+                                ${screenshotTitle(filename)}
+
+                            </figcaption>
+
+                        </figure>
+
+                    `).join("")}
+
+                </div>
+
+            </div>
+
+
+            <!-- RESEARCH LIMITATIONS -->
+
+            <div class="dossier-section">
+
+                <h3>Experimental Scope & Limitations</h3>
+
+                <p class="dossier-description">
+
+                    ${project.limitation}
+
+                </p>
+
+            </div>
+
+
+            <!-- FINAL PROJECT LINKS -->
+
+            ${renderProjectLinks(project)}
+
+        `;
+
+
+        /* Hide unavailable images gracefully */
+
+        dialogContent.querySelectorAll("img")
+            .forEach(image => {
+
+                image.addEventListener("error", () => {
+
+                    const figure =
+                        image.closest("figure");
+
+                    if (figure) {
+
+                        figure.hidden = true;
+
+                    } else {
+
+                        image.hidden = true;
+
+                    }
+
+                }, { once: true });
+
+            });
+
+
+        dialog.showModal();
+
+        dialog.scrollTop = 0;
+
+        document.body.classList.add(
+            "dialog-active"
+        );
+
+        closeButton?.focus({
+            preventScroll: true
+        });
+
+    }
+
+
+    /* ================= CATEGORY FILTERS ================= */
+
+    filters.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            filters.forEach(item => {
+
+                item.classList.remove("active");
+
+                item.setAttribute(
+                    "aria-pressed",
+                    "false"
+                );
+
+            });
+
+
+            button.classList.add("active");
+
+            button.setAttribute(
+                "aria-pressed",
+                "true"
+            );
+
+
+            renderProjects(
+
+                button.dataset.filter
+
+            );
+
+        });
+
+    });
+
+
+    /* ================= CLOSE POPUP ================= */
+
+    closeButton?.addEventListener("click", () => {
+
+        dialog.close();
+
+    });
+
+
+    dialog.addEventListener("close", () => {
+
+        document.body.classList.remove(
+            "dialog-active"
+        );
+
+        if (
+            lastFocusedElement &&
+            lastFocusedElement.isConnected
+        ) {
+
+            lastFocusedElement.focus({
+                preventScroll: true
+            });
+
+        }
+
+    });
+
+
+    /* Close when clicking outside the popup */
+
+    dialog.addEventListener("click", event => {
+
+        if (event.target !== dialog) {
+
+            return;
+
+        }
+
+        const rect =
+            dialog.getBoundingClientRect();
+
+        const outside =
+
+            event.clientX < rect.left ||
+            event.clientX > rect.right ||
+            event.clientY < rect.top ||
+            event.clientY > rect.bottom;
+
+        if (outside) {
+
+            dialog.close();
+
+        }
+
+    });
+
+
+    /* ================= INITIALIZATION ================= */
+
+    renderProjects();
+
+})();
