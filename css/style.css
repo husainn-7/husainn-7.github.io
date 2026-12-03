@@ -720,13 +720,13 @@ a:focus-visible {
 
 .section {
 
-    padding-block: 110px;
+    padding-block: 45px;
 
 }
 
 .section-heading {
 
-    margin-bottom: 45px;
+    margin-bottom: 30px;
 
 }
 
@@ -762,7 +762,7 @@ a:focus-visible {
 .section-description {
 
     max-width: 650px;
-    margin-top: 18px;
+    margin-top: 14px;
 
     color: var(--muted);
     font-size: 0.95rem;
@@ -776,7 +776,7 @@ a:focus-visible {
     height: 1px;
 
     background: var(--border);
-    margin-top: 28px;
+    margin-top: 20px;
 
 }
 
@@ -1642,7 +1642,7 @@ a:focus-visible {
 
 .contact-section {
 
-    padding-bottom: 130px;
+    padding-bottom: 45px;
 
 }
 
@@ -1729,7 +1729,7 @@ a:focus-visible {
     background: #080808;
     border-top: 1px solid var(--border);
 
-    padding-block: 40px;
+    padding-block: 28px;
 
 }
 
@@ -2096,7 +2096,7 @@ a:focus-visible {
 
     .section {
 
-        padding-block: 75px;
+        padding-block: 28px;
 
     }
 
@@ -2750,7 +2750,7 @@ body {
 }
 
 .extra-work-item {
-    padding: 32px 0;
+    padding: 24px 0;
     border-bottom: 1px solid #292929;
 }
 
@@ -2833,4 +2833,89 @@ body {
 .projects-section {
     padding-top: 48px !important;
     margin-top: 0 !important;
+}
+
+/* ===== PORTFOLIO SPACING SYSTEM ===== */
+
+#identity,
+#projects,
+#mini-systems,
+#extra-work,
+#archive,
+#arsenal,
+#timeline,
+#contact {
+    padding-top: 45px !important;
+    padding-bottom: 45px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+#extra-work .extra-work-item:last-child {
+    padding-bottom: 0;
+}
+
+#contact {
+    padding-bottom: 45px !important;
+}
+
+.footer {
+    margin-top: 0;
+    padding-block: 28px;
+}
+
+/* Tablet spacing */
+
+@media (max-width: 1024px) {
+
+    #identity,
+    #projects,
+    #mini-systems,
+    #extra-work,
+    #archive,
+    #arsenal,
+    #timeline,
+    #contact {
+        padding-top: 36px !important;
+        padding-bottom: 36px !important;
+    }
+
+}
+
+/* Mobile spacing */
+
+@media (max-width: 760px) {
+
+    #identity,
+    #projects,
+    #mini-systems,
+    #extra-work,
+    #archive,
+    #arsenal,
+    #timeline,
+    #contact {
+        padding-top: 28px !important;
+        padding-bottom: 28px !important;
+    }
+
+    .section-heading {
+        margin-bottom: 24px;
+    }
+
+    .section-description {
+        margin-top: 12px;
+    }
+
+    .section-line {
+        margin-top: 16px;
+    }
+
+    .extra-work-item {
+        padding-block: 20px;
+    }
+
+    .footer {
+        padding-block: 24px;
+    }
+
 }
