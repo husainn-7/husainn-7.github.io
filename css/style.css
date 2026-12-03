@@ -228,7 +228,6 @@ a:focus-visible {
 .navigation-container {
 
     width: min(1400px, 92%);
-    min-height: 78px;
     margin: auto;
 
     display: flex;
@@ -2790,4 +2789,48 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+}
+/* ================= MINIMAL PORTFOLIO CLEANUP ================= */
+
+.section-index,
+.navigation-status,
+.footer-status,
+.system-label {
+    display: none !important;
+}
+
+.archive-card > span:first-child {
+    display: none !important;
+}
+
+.section-heading h2 > span {
+    display: none;
+}
+
+/* ===== tighten space between About and Featured Projects ===== */
+
+#identity,
+.identity-section,
+.about-section {
+    min-height: auto !important;
+    padding-bottom: 48px !important;
+    margin-bottom: 0 !important;
+}
+
+#identity .identity-description,
+.identity-section .identity-description,
+.about-section .identity-description {
+    margin-bottom: 0 !important;
+}
+
+#identity .identity-description p:last-child,
+.identity-section .identity-description p:last-child,
+.about-section .identity-description p:last-child {
+    margin-bottom: 0 !important;
+}
+
+#projects,
+.projects-section {
+    padding-top: 48px !important;
+    margin-top: 0 !important;
 }
