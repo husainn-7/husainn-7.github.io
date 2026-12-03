@@ -612,6 +612,146 @@ projects.push({
 
 
 
+
+    /* ================= AEGIS ================= */
+
+    projects.push({
+    "id": "aegis",
+    "code": "M04",
+    "name": "AEGIS",
+    "mini": true,
+    "category": "Cybersecurity Financial Impact Intelligence",
+    "filters": [
+        "ai",
+        "security"
+    ],
+    "description": "An explainable machine learning research system integrating large-scale statistical analytics, cybersecurity financial loss estimation, feature ablation and empirical uncertainty analysis.",
+    "overview": "AEGIS investigates whether cybersecurity financial losses can be estimated from incident metadata alone or require post-incident information. Built upon an R-based data engineering pipeline containing 592,258 cleaned records, the system evaluates seven regression algorithms across 361,837 matched observations. Experiments use chronological training from 2020–2023, validation in 2024 and independent temporal holdout evaluation in 2025. Metadata-only models failed to outperform the historical mean baseline, while a two-feature linear regression model achieved a holdout R² of 0.872172 using reported ransom and downtime. Results are presented through an interactive seven-module intelligence dashboard.",
+    "cover": "dashboard-command-centre.png",
+    "tags": [
+        "Python",
+        "R",
+        "Machine Learning",
+        "Scikit-learn",
+        "XGBoost",
+        "Streamlit",
+        "Plotly",
+        "Pytest"
+    ],
+    "highlight": "0.8722 holdout R² · 49 automated tests",
+    "features": [
+        "Large-scale R data engineering and statistical analysis",
+        "Matched early and post-incident experimental cohorts",
+        "Chronological training, validation and holdout separation",
+        "Seven regression algorithms and fourteen benchmark pipelines",
+        "Training-only preprocessing and feature exclusion",
+        "Five comparative feature ablation configurations",
+        "Permutation feature importance and residual analysis",
+        "Source-specific regression relationship analysis",
+        "Interpretable two-feature financial loss estimation",
+        "Empirical 90% and 95% uncertainty intervals",
+        "Final evaluation on 51,869 reserved observations",
+        "Seven-module interactive intelligence dashboard",
+        "Analytical chart and estimation report exports",
+        "49 automated core system tests"
+    ],
+    "metrics": [
+        {
+            "value": "592,258",
+            "label": "Cleaned integrated records"
+        },
+        {
+            "value": "361,837",
+            "label": "Matched ML observations"
+        },
+        {
+            "value": "0.872172",
+            "label": "Final holdout R²"
+        },
+        {
+            "value": "64.25%",
+            "label": "Holdout RMSE reduction"
+        },
+        {
+            "value": "55.97%",
+            "label": "Holdout MAE reduction"
+        },
+        {
+            "value": "95.1397%",
+            "label": "Observed 95% interval coverage"
+        },
+        {
+            "value": "51,869",
+            "label": "Reserved test observations"
+        },
+        {
+            "value": "23",
+            "label": "Analytical visualisations"
+        },
+        {
+            "value": "49/49",
+            "label": "Automated tests passed"
+        }
+    ],
+    "screenshots": [
+        "dashboard-command-centre.png",
+        "r_analytics/09_analytical_dashboard.png",
+        "ml_analytics/01_post_incident_benchmark.png"
+    ],
+    "galleryGroups": [
+        {
+            "title": "Application Interface",
+            "description": "Actual AEGIS development screenshots, including the final branded Command Centre and earlier module previews.",
+            "images": [
+                "dashboard-command-centre.png",
+                "dashboard-statistical-intelligence.png",
+                "dashboard-model-benchmark.png",
+                "dashboard-explainability.png",
+                "dashboard-estimator.png",
+                "dashboard-holdout.png",
+                "dashboard-research.png"
+            ]
+        },
+        {
+            "title": "Statistical Intelligence",
+            "description": "Fourteen R visualisations covering data quality, historical distributions, operational downtime and reported financial relationships.",
+            "images": [
+                "r_analytics/01_historical_incidents.png",
+                "r_analytics/02_country_distribution.png",
+                "r_analytics/03_webserver_distribution.png",
+                "r_analytics/04_missing_value_heatmap.png",
+                "r_analytics/05_downtime_distribution.png",
+                "r_analytics/06_data_quality.png",
+                "r_analytics/07_server_downtime.png",
+                "r_analytics/08_cleaning_performance.png",
+                "r_analytics/09_analytical_dashboard.png",
+                "r_analytics/10_financial_loss_distribution.png",
+                "r_analytics/11_correlation_heatmap.png",
+                "r_analytics/12_ransom_comparison.png",
+                "r_analytics/13_downtime_vs_loss.png",
+                "r_analytics/14_ransom_vs_loss.png"
+            ]
+        },
+        {
+            "title": "Machine Learning Intelligence",
+            "description": "Nine analytical visualisations covering model benchmarking, efficiency, feature ablation, residual analysis and explainability.",
+            "images": [
+                "ml_analytics/01_early_benchmark.png",
+                "ml_analytics/01_post_incident_benchmark.png",
+                "ml_analytics/02_training_efficiency.png",
+                "ml_analytics/03_feature_ablation.png",
+                "ml_analytics/04_actual_vs_predicted.png",
+                "ml_analytics/05_residual_distribution.png",
+                "ml_analytics/06_residual_error_structure.png",
+                "ml_analytics/07_feature_importance.png",
+                "ml_analytics/08_source_performance.png"
+            ]
+        }
+    ],
+    "limitation": "AEGIS is an experimental research system. Original dataset provenance, financial currency and loss scale remain unconfirmed. Ransom and downtime represent post-incident information rather than early predictive signals. Learned coefficients do not establish causal relationships. Temporal holdout performance does not establish external real-world validity. Empirical uncertainty coverage is not guaranteed for future observations. Original datasets and trained model artifacts are excluded from public distribution.",
+    "repository": "https://github.com/husainn-7/aegis"
+});
+
     window.PORTFOLIO_PROJECTS = projects;
 
 

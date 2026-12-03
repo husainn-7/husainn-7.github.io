@@ -75,6 +75,17 @@
 
     function formatTitle(filename) {
 
+        if (project.id === "aegis") {
+
+            filename = filename
+                .split("/")
+                .pop()
+                .replace(/^\d+_/, "");
+
+        }
+
+
+
         return filename
             .replace(/\.[^.]+$/, "")
             .replace(/[-_]/g, " ")
@@ -157,12 +168,110 @@ architecture.cortex = [
 ];
 
 
+
+
+    architecture.aegis = [
+
+        "R Data Engineering",
+
+        "Matched Cohort Construction",
+
+        "Chronological Preprocessing",
+
+        "Comparative Machine Learning",
+
+        "Feature Ablation & Explainability",
+
+        "Uncertainty & Holdout Evaluation",
+
+        "Inference Engine & Dashboard"
+
+    ];
+
     const workflow =
         architecture[project.id] || [];
 
 
     const otherProjects =
         projects.filter(item => item.id !== project.id);
+
+
+
+
+    function renderGalleryImages(images) {
+
+        return `
+
+            <div class="showcase-gallery">
+
+                ${images.map(filename => `
+
+                    <figure>
+
+                        <a
+                            href="${imagePath(filename)}"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <img
+                                src="${imagePath(filename)}"
+                                alt="${project.name} - ${formatTitle(filename)}"
+                                loading="lazy"
+                                decoding="async">
+
+                        </a>
+
+                        <figcaption>
+                            ${formatTitle(filename)}
+                        </figcaption>
+
+                    </figure>
+
+                `).join("")}
+
+            </div>
+
+        `;
+
+    }
+
+
+    function renderProjectGallery() {
+
+        if (!project.galleryGroups) {
+
+            return renderGalleryImages(
+                project.screenshots
+            );
+
+        }
+
+        return project.galleryGroups
+
+            .filter(group => group.images.length > 0)
+
+            .map(group => `
+
+                <div style="margin-bottom: 42px;">
+
+                    <h3 style="margin-bottom: 10px;">
+                        ${group.title}
+                    </h3>
+
+                    <p class="section-description"
+                       style="margin-bottom: 20px;">
+
+                        ${group.description}
+
+                    </p>
+
+                    ${renderGalleryImages(group.images)}
+
+                </div>
+
+            `).join("");
+
+    }
 
 
     container.innerHTML = `
@@ -389,40 +498,7 @@ architecture.cortex = [
 
             </div>
 
-            <div class="showcase-gallery">
-
-                ${project.screenshots.map(filename => `
-
-                    <figure>
-
-                        <a
-                            href="${imagePath(filename)}"
-                            target="_blank"
-                            rel="noopener noreferrer">
-
-                            <img
-
-                                src="${imagePath(filename)}"
-
-                                alt="${project.name} - ${formatTitle(filename)}"
-
-                                loading="lazy"
-
-                                decoding="async">
-
-                        </a>
-
-                        <figcaption>
-
-                            ${formatTitle(filename)}
-
-                        </figcaption>
-
-                    </figure>
-
-                `).join("")}
-
-            </div>
+            ${renderProjectGallery()}
 
         </section>
 
