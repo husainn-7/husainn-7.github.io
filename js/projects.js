@@ -752,6 +752,72 @@ projects.push({
     "repository": "https://github.com/husainn-7/aegis"
 });
 
+    projects.push({
+    "id": "kashmir",
+    "code": "006",
+    "name": "KASHMIR",
+    "category": "Global Islamic Knowledge Hub",
+    "filters": [
+        "ai"
+    ],
+    "description": "An AI-assisted multilingual Islamic knowledge research platform combining semantic retrieval, source preservation and transparent scholarly attribution.",
+    "overview": "KASHMIR is a local-first research platform designed to make Prophetic narrations accessible across 15 target languages with varying coverage. It integrates six major Hadith collections, multilingual retrieval, local embedding-based reranking and comprehensive source provenance. The project is committed to remaining free forever, without advertisements or subscriptions.",
+    "cover": "cover.svg",
+    "tags": [
+        "Python",
+        "FastAPI",
+        "NLP",
+        "SQLite FTS5",
+        "Ollama",
+        "Qwen3 Embedding"
+    ],
+    "highlight": "342,016 imported source records",
+    "features": [
+        "Six major Hadith collections",
+        "Retrieval across 15 target languages with varying coverage",
+        "Original Arabic source preservation",
+        "Compatible English companion translations",
+        "AI-assisted semantic reranking",
+        "1024-dimensional local embeddings",
+        "Scholarly grading attribution and source provenance",
+        "Automated textual reconciliation and integrity auditing",
+        "Responsive multilingual interface",
+        "Free forever under a non-commercial software licence"
+    ],
+    "metrics": [
+        {
+            "value": "342,016",
+            "label": "Imported source records"
+        },
+        {
+            "value": "531,870",
+            "label": "Attributed grading entries"
+        },
+        {
+            "value": "33,956",
+            "label": "Reference candidates"
+        },
+        {
+            "value": "15",
+            "label": "Target languages"
+        },
+        {
+            "value": "110",
+            "label": "Passing automated tests"
+        },
+        {
+            "value": "0",
+            "label": "Detected database fidelity errors"
+        }
+    ],
+    "screenshots": [
+        "cover.svg"
+    ],
+    "limitation": "Version v0.3.0-alpha is a research prototype. Independent scholarly verification and complete translation coverage have not been established. AI assists retrieval rather than generating religious content. Public religious corpus deployment remains blocked. The software release excludes religious datasets.",
+    "repository": "https://github.com/husainn-7/kashmir",
+    "mini": false
+});
+
     window.PORTFOLIO_PROJECTS = projects;
 
 

@@ -188,6 +188,15 @@ architecture.cortex = [
 
     ];
 
+    architecture.kashmir = [
+        "Multilingual Search Interface",
+        "FastAPI Request Processing",
+        "SQLite FTS5 Candidate Retrieval",
+        "Qwen3 Embeddings and Semantic Reranking",
+        "Arabic and English Source Correspondence",
+        "Source Evidence and Grading Attribution"
+    ];
+
     const workflow =
         architecture[project.id] || [];
 
