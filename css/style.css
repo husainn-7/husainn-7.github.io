@@ -2919,3 +2919,5 @@ body {
     }
 
 }
+
+.contact-links a{display:grid;grid-template-columns:20px minmax(0,1fr) 20px;text-align:center;align-items:center}.contact-links a span:first-child{justify-self:start}.contact-links a span:last-child{justify-self:end}
