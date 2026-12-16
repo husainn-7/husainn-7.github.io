@@ -26,6 +26,8 @@
 
     <link rel="stylesheet" href="css/style.css?v=contact-v3">
     <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/dashboard.css?v=1">
+    <link rel="stylesheet" href="css/night.css">
 
 <script type="application/ld+json">
 {
@@ -69,90 +71,79 @@
 <link rel="canonical" href="https://husainn-7.github.io/">
 </head>
 
-<body>
+<body class="dashboard-page">
 
-    <!-- SYSTEM INITIALIZATION -->
-
-    <div id="boot-screen"
-         class="boot-screen"
-         hidden>
-
+    <div id="boot-screen" class="boot-screen" hidden>
         <div class="boot-content">
+            <svg viewBox="0 0 320 130"
+                     class="boot-emblem"
+                     aria-hidden="true">
 
-            <svg class="boot-emblem"
-                 viewBox="0 0 320 130"
-                 aria-hidden="true">
+                    <path d="
+                        M5 15
+                        L85 35
+                        L125 18
+                        L137 48
+                        L148 40
+                        L150 18
+                        L160 32
+                        L170 18
+                        L172 40
+                        L183 48
+                        L195 18
+                        L235 35
+                        L315 15
+                        L270 76
+                        L228 65
+                        L190 105
+                        L177 88
+                        L160 125
+                        L143 88
+                        L130 105
+                        L92 65
+                        L50 76
+                        Z"
+                        fill="currentColor"/>
 
-                <path d="
-                    M5 15
-                    L85 35
-                    L125 18
-                    L137 48
-                    L148 40
-                    L150 18
-                    L160 32
-                    L170 18
-                    L172 40
-                    L183 48
-                    L195 18
-                    L235 35
-                    L315 15
-                    L270 76
-                    L228 65
-                    L190 105
-                    L177 88
-                    L160 125
-                    L143 88
-                    L130 105
-                    L92 65
-                    L50 76
-                    Z"
-                    fill="currentColor"/>
-
-            </svg>
-
-            <p class="system-label">
-                PERSONAL INTELLIGENCE ARCHIVE
-            </p>
-
-            <h1>BATCOMPUTER</h1>
-
-            <p class="boot-version">
-                SYSTEM INTERFACE // V1.0
-            </p>
-
-            <div id="boot-logs"
-                 class="boot-logs">
-            </div>
-
-            <div class="boot-progress">
-                <div id="boot-progress-bar"></div>
-            </div>
-
-            <div class="boot-footer">
-
-                <span id="boot-status">
-                    INITIALIZING
-                </span>
-
-                <span id="boot-percentage">
-                    0%
-                </span>
-
-            </div>
-
-            <button id="skip-boot"
-                    class="skip-button">
-                Skip initialization
-            </button>
-
+                </svg>
         </div>
-
+        <button type="button" class="intro-skip">Skip intro</button>
     </div>
-
+    <script src="js/boot.js"></script>
 
     <!-- ATMOSPHERIC BACKGROUND -->
 
+    <svg viewBox="0 0 320 130"
+                     class="ambient-bat"
+                     aria-hidden="true">
+
+                    <path d="
+                        M5 15
+                        L85 35
+                        L125 18
+                        L137 48
+                        L148 40
+                        L150 18
+                        L160 32
+                        L170 18
+                        L172 40
+                        L183 48
+                        L195 18
+                        L235 35
+                        L315 15
+                        L270 76
+                        L228 65
+                        L190 105
+                        L177 88
+                        L160 125
+                        L143 88
+                        L130 105
+                        L92 65
+                        L50 76
+                        Z"
+                        fill="currentColor"/>
+
+                </svg>
     <div class="background-grid"
          aria-hidden="true"></div>
 
@@ -212,19 +203,20 @@
 
             </a>
 
-            <nav id="navigation"
-                 class="navigation"
-                 aria-label="Main navigation">
-
-                <a href="#home">Home</a>
+            <nav id="navigation" class="navigation" aria-label="Main navigation">
                 <a href="#identity">About</a>
+                <a href="#home">Overview</a>
                 <a href="#projects">Projects</a>
-                <a href="#arsenal">Skills</a>
-                <a href="#timeline">Journey</a>
                 <a href="#research">Research</a>
+                <a href="#arsenal">Skills</a>
+                <a href="#timeline">Experience</a>
                 <a href="#contact">Contact</a>
-
             </nav>
+            <div class="sidebar-links">
+                <a href="https://github.com/husainn-7" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                <a href="https://orcid.org/0009-0006-6958-2020" target="_blank" rel="noopener noreferrer">ORCID &#8599;</a>
+                <a href="assets/documents/Hussain_Muntaha_Resume.pdf" download>Download CV &#8595;</a>
+            </div>
 
             <div class="navigation-status">
 
@@ -251,142 +243,92 @@
     </header>
 
 
-    <main>
+    <main id="dashboard-main">
 
         <!-- HERO / IDENTITY -->
 
-        <section id="home"
-                 class="hero">
+        <section id="home" class="dashboard-home">
+            <div class="dashboard-welcome">
+                <svg viewBox="0 0 320 130"
+                     class="welcome-bat"
+                     aria-hidden="true">
 
-            <div class="hero-background"
-                 aria-hidden="true"></div>
+                    <path d="
+                        M5 15
+                        L85 35
+                        L125 18
+                        L137 48
+                        L148 40
+                        L150 18
+                        L160 32
+                        L170 18
+                        L172 40
+                        L183 48
+                        L195 18
+                        L235 35
+                        L315 15
+                        L270 76
+                        L228 65
+                        L190 105
+                        L177 88
+                        L160 125
+                        L143 88
+                        L130 105
+                        L92 65
+                        L50 76
+                        Z"
+                        fill="currentColor"/>
 
-            <div class="hero-content">
-
-                <div class="system-label hero-label">
-
-                    <span class="status-dot"></span>
-
-                    PERSONAL ENGINEERING ARCHIVE
-
+                </svg>
+                <div class="welcome-intro">
+                    <p class="dashboard-kicker">Computer Science / Artificial Intelligence</p>
+                    <h1>Hussain <span>Muntaha</span></h1>
+                    <p class="welcome-subtitle">Building intelligent systems.</p>
+                    <p class="welcome-description">Computer Science undergraduate at Asia Pacific University, Malaysia. I explore machine learning, computer vision, autonomous systems and AI-driven cybersecurity through independent engineering and research.</p>
+                    <div class="welcome-actions">
+                        <a href="#projects" class="button button-primary">Explore projects &#8594;</a>
+                        <a href="#research" class="button button-secondary">View research &#8594;</a>
+                    </div>
                 </div>
-
-                <p class="hero-eyebrow">
-                    COMPUTER SCIENCE / ARTIFICIAL INTELLIGENCE
-                </p>
-
-                <h1>
-                    HUSSAIN
-                    <span>MUNTAHA</span>
-                </h1>
-
-                <div class="hero-divider"></div>
-
-                <h2>
-                    Building Intelligent Systems
-                </h2>
-
-                <p class="hero-description">
-
-                    Computer Science student specializing
-                    in Artificial Intelligence, exploring
-                    machine learning, autonomous systems,
-                    computer vision and cybersecurity.
-
-                </p>
-
-                <div class="hero-actions">
-
-                    <a href="#projects"
-                       class="button button-primary">
-
-                        EXPLORE PROJECTS
-
-                        <span aria-hidden="true">
-                            &#8594;
-                        </span>
-
-                    </a>
-
-                    <a href="https://github.com/husainn-7"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="button button-secondary">
-
-                        GITHUB PROFILE
-
-                    </a>
-
-                
-                    <a href="assets/documents/Hussain_Muntaha_Resume.pdf" class="button button-secondary" download>DOWNLOAD CV &#8595;</a>
+                <div class="welcome-location">
+                    <span>Kuala Lumpur, Malaysia</span>
+                    <span id="system-clock">--:--:-- MYT</span>
                 </div>
-
             </div>
-
-            <div class="hero-coordinate">
-
-                <span>BASED IN</span>
-
-                <strong>
-                    KUALA LUMPUR, MALAYSIA
-                </strong>
-
-                <span id="system-clock">
-                    --:--:--
-                </span>
-
+            <div class="dashboard-stats" aria-label="Portfolio statistics">
+                <a href="#projects"><strong>19</strong><span>Engineering projects</span></a>
+                <a href="#projects"><strong>6</strong><span>Flagship AI systems</span></a>
+                <a href="#research"><strong>38.2M</strong><span>Network flows studied</span></a>
+                <a href="#research"><strong>1,240</strong><span>Research evaluations</span></a>
             </div>
-
-            <a href="#identity"
-               class="scroll-indicator"
-               aria-label="Scroll to about section">
-
-                <span>SCROLL TO EXPLORE</span>
-
-                <span>&#8595;</span>
-
-            </a>
-
-        </section>
-
-
-        <!-- PROJECT METRICS -->
-
-        <section class="statistics"
-                 aria-label="Selected project statistics">
-
-            <div class="statistic">
-
-                <strong>19</strong>
-
-                <span>ENGINEERING PROJECTS</span>
-
+            <div class="dashboard-feature-grid">
+                <article class="dashboard-feature">
+                    <div>
+                        <h2>Selected engineering work</h2>
+                        <p>AI assistants, cybersecurity analytics, computer vision and autonomous simulation.</p>
+                    </div>
+                    <div class="dashboard-project-preview">
+                        <a href="project.html?id=argus"><img src="assets/screenshots/argus/dashboard.png" alt="ARGUS AI interface" loading="lazy"><span>ARGUS AI</span></a>
+                        <a href="project.html?id=vigilante"><img src="assets/screenshots/vigilante/command_center.png" alt="VIGILANTE AI simulation interface" loading="lazy"><span>VIGILANTE AI</span></a>
+                    </div>
+                    <a class="dashboard-text-link" href="#projects">All projects &#8594;</a>
+                </article>
+                <article class="dashboard-feature research-feature">
+                    <div>
+                        <p class="dashboard-kicker">Independent research / 2026</p>
+                        <h2>Beyond In-Domain Accuracy</h2>
+                        <p>Machine learning intrusion detection under distribution shift and telemetry loss.</p>
+                    </div>
+                    <div class="research-feature-meta">
+                        <span>Published research software</span>
+                        <p>Manuscript not submitted or peer reviewed.</p>
+                    </div>
+                    <div class="research-feature-actions">
+                        <a class="dashboard-text-link" href="#research">Research details &#8594;</a>
+                        <a class="dashboard-text-link" href="https://doi.org/10.5281/zenodo.25290263" target="_blank" rel="noopener noreferrer">Zenodo record &#8599;</a>
+                    </div>
+                </article>
             </div>
-
-            <div class="statistic">
-
-                <strong>06</strong>
-
-                <span>FLAGSHIP AI SYSTEMS</span>
-
-            </div>
-
-            <div class="statistic">
-
-                <strong>04</strong>
-
-                <span>MINI SYSTEMS</span>
-
-            </div>
-
-            <div class="statistic">
-
-                <strong>361K+</strong>
-
-                <span>AEGIS ML OBSERVATIONS</span>
-
-            </div>
-
         </section>
 
 
@@ -538,6 +480,7 @@
                 <div class="section-line"></div>
 
             </div>
+            <nav class="dashboard-tabs" aria-label="Project categories"><a href="#projects" aria-current="page">Flagship AI</a><a href="#mini-systems">Mini systems</a><a href="#extra-work">Earlier work</a><a href="#archive">Web apps</a></nav>
 
             <div class="project-toolbar">
 
@@ -607,6 +550,7 @@
                 <p class="section-description">Focused experiments in legal retrieval, model serving and inference engineering.</p>
                 <div class="section-line"></div>
             </div>
+            <nav class="dashboard-tabs" aria-label="Project categories"><a href="#projects">Flagship AI</a><a href="#mini-systems" aria-current="page">Mini systems</a><a href="#extra-work">Earlier work</a><a href="#archive">Web apps</a></nav>
             <div id="mini-project-grid" class="project-grid"></div>
         </section>
 
@@ -647,6 +591,7 @@
 
         <div class="section-line"></div>
     </div>
+            <nav class="dashboard-tabs" aria-label="Project categories"><a href="#projects">Flagship AI</a><a href="#mini-systems">Mini systems</a><a href="#extra-work" aria-current="page">Earlier work</a><a href="#archive">Web apps</a></nav>
 
     <div class="extra-work-list">
 
@@ -801,11 +746,12 @@
 
                 <p class="section-index">05 / DEVELOPMENT ARCHIVE</p>
 
-                <h2>Extra Work</h2>
+                <h2>Web Applications</h2>
 
                 <div class="section-line"></div>
 
             </div>
+            <nav class="dashboard-tabs" aria-label="Project categories"><a href="#projects">Flagship AI</a><a href="#mini-systems">Mini systems</a><a href="#extra-work">Earlier work</a><a href="#archive" aria-current="page">Web apps</a></nav>
 
             <div class="archive-grid">
 
@@ -1077,52 +1023,34 @@
 
         <!-- CONTACT -->
 
-        
+
         <section id="research" class="section container">
             <div class="section-heading reveal">
                 <h2>Research &amp; Publications</h2>
                 <div class="section-line"></div>
             </div>
-
-            <article class="archive-card reveal">
-                <span>INDEPENDENT RESEARCH / 2026</span>
-
-                <h3>Beyond In-Domain Accuracy</h3>
-
-                <p>
-                    Evaluating the Robustness of Machine Learning
-                    Intrusion Detection Under Distribution Shift
-                    and Telemetry Loss.
-                </p>
-
-                <p>Hussain Muntaha</p>
-
-                <p>
-                    38.2 million network flows<br>
-                    3 benchmark datasets<br>
-                    40 trained models<br>
-                    1,240 experimental evaluations
-                </p>
-
-                <p>
-                    Research software published on Zenodo.
-                    Associated manuscript awaiting submission
-                    and peer review.
-                </p>
-
-                <a class="archive-link"
-                   href="https://doi.org/10.5281/zenodo.25290263"
-                   target="_blank" rel="noopener noreferrer">
-                    VIEW RESEARCH RECORD &#8599;
-                </a>
-
-                <a class="archive-link"
-                   href="https://orcid.org/0009-0006-6958-2020"
-                   target="_blank" rel="noopener noreferrer">
-                    ORCID PROFILE &#8599;
-                </a>
-
-                <p>DOI: 10.5281/zenodo.25290263</p>
+            <article class="research-record">
+                <div class="research-record-heading">
+                    <p class="dashboard-kicker">Published research software / December 2026</p>
+                    <h3>Beyond In-Domain Accuracy</h3>
+                    <p>Evaluating the Robustness of Machine Learning Intrusion Detection Under Distribution Shift and Telemetry Loss.</p>
+                    <p class="research-byline">Hussain Muntaha &middot; Independent researcher</p>
+                </div>
+                <div class="research-record-stats">
+                    <div><strong>38.2M</strong><span>Network flows</span></div>
+                    <div><strong>3</strong><span>Datasets</span></div>
+                    <div><strong>40</strong><span>Models</span></div>
+                    <div><strong>1,240</strong><span>Evaluations</span></div>
+                </div>
+                <div class="research-record-info">
+                    <h4>Research status</h4>
+                    <p>Reproducibility package published on Zenodo, with restricted file access. Associated manuscript prepared but not submitted or peer reviewed.</p>
+                    <p>DOI: <a href="https://doi.org/10.5281/zenodo.25290263">10.5281/zenodo.25290263</a></p>
+                    <div class="welcome-actions">
+                        <a class="button button-primary" href="https://doi.org/10.5281/zenodo.25290263" target="_blank" rel="noopener noreferrer">Research record &#8599;</a>
+                        <a class="button button-secondary" href="https://orcid.org/0009-0006-6958-2020" target="_blank" rel="noopener noreferrer">ORCID profile &#8599;</a>
+                    </div>
+                </div>
             </article>
         </section>
 
@@ -1136,10 +1064,10 @@
         <h3>Let&#39;s build something meaningful.</h3>
         <p>Open to professional connections, technical discussions, collaborative projects and opportunities in AI and software engineering.</p>
         <div class="contact-links">
-<a href="https://www.instagram.com/husainnm.7/" target="_blank" rel="noopener noreferrer"><span>04</span> INSTAGRAM <span>&#8599;</span></a>
-            <a href="https://github.com/husainn-7" target="_blank" rel="noopener noreferrer"><span>01</span> GITHUB <span>&#8599;</span></a>
-            <a href="tel:+60147645062"><span>02</span> PHONE NUMBER <span>&#8599;</span></a>
-            <a href="mailto:hussainmuntaha34@gmail.com"><span>03</span> EMAIL <span>&#8599;</span></a>
+            <a href="tel:+60147645062"><span aria-hidden="true"></span> PHONE NUMBER <span>&#8599;</span></a>
+            <a href="mailto:hussainmuntaha34@gmail.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg> EMAIL <span>&#8599;</span></a>
+            <a href="https://github.com/husainn-7" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg> GITHUB <span>&#8599;</span></a>
+            <a href="https://www.instagram.com/husainnm.7/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="18" cy="6" r="1.25" stroke="none" fill="currentColor"/></svg> INSTAGRAM <span>&#8599;</span></a>
         </div>
     </div>
 </section>
@@ -1187,8 +1115,7 @@
     <!-- JAVASCRIPT MODULES -->
 
     <script src="js/projects.js?v=soul-v1" defer></script>
-    <script src="js/boot.js" defer></script>
-    <script src="js/main.js" defer></script>
+    <script src="js/dashboard.js?v=1" defer></script>
 
 </body>
 </html>

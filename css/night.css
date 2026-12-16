@@ -1,0 +1,55 @@
+/* Use the existing portfolio mark and intro animation. */
+.dashboard-page {
+    background: #090a0c;
+    isolation: isolate;
+}
+.dashboard-page .background-glow {
+    z-index: -3;
+    background: radial-gradient(ellipse at 82% 22%, #323339 0%, #17191d 30%, transparent 66%),
+                linear-gradient(130deg, #090a0b, #101113 55%, #070708);
+}
+.dashboard-page .background-grid { z-index: -1; opacity: .7; }
+.ambient-bat {
+    position: fixed; z-index: -2; pointer-events: none;
+    width: min(81vw, 1320px); right: -5vw; top: 12vh;
+    color: #090a0c; opacity: .65;
+    filter: drop-shadow(0 1px 1px #9e83514a);
+}
+.dashboard-page .dashboard-welcome {
+    isolation: isolate; overflow: hidden;
+    background: radial-gradient(ellipse at 82% 40%, #575450, #25282d 32%, #121316 70%);
+    border-color: #4b4130; border-top-color: var(--gold);
+}
+.welcome-bat {
+    position: absolute; width: 64%; right: -4%; top: 43%;
+    transform: translateY(-50%); pointer-events: none; z-index: -2;
+    color: #090a0c;
+    filter: drop-shadow(0 1px 1px #dabc84aa) drop-shadow(0 9px 15px #0009);
+}
+.dashboard-welcome::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(90deg, #101113 3%, #101113ea 33%, #10111360 68%, transparent),
+                linear-gradient(0deg, #08090bf5, transparent 46%);
+}
+.dashboard-page .welcome-description { color: #d3d3d3; max-width: 54ch; }
+.dashboard-page .welcome-location { color: #c5c5c5; }
+.dashboard-page .section-heading h2 { text-shadow: 0 2px 12px #000; }
+.dashboard-page .boot-screen {
+    background: radial-gradient(ellipse at 50% 44%, #25272b, #090a0d 48%, #030303);
+    text-align: center;
+}
+.dashboard-page .boot-content .boot-emblem {
+    width: min(300px, 68vw); color: #ceaf79;
+}
+.intro-skip {
+    position: absolute; bottom: 7%; right: 6%;
+    background: transparent; color: #d2c5ab; border: 1px solid #63553d;
+    font: .75rem var(--mono); padding: 12px 18px;
+}
+.intro-skip:hover { background: #302a20; }
+@media (max-width: 760px) {
+    .dashboard-page .dashboard-welcome { padding-top: 105px; }
+    .welcome-bat { width: min(63%, 230px); right: 5%; top: 55px; }
+    .dashboard-welcome::before { background: linear-gradient(0deg,#0c0d10 5%,#101113eb 73%,transparent 96%); }
+    .ambient-bat { width: 112vw; right: -12vw; }
+}
