@@ -22,7 +22,7 @@
         params.get("id");
 
     const project =
-        projects.find(item => item.id === projectId);
+        projects.find(item => item.id === (projectId === 'kashmir' ? 'soul' : projectId));
 
 
     if (!project) {
@@ -188,7 +188,7 @@ architecture.cortex = [
 
     ];
 
-    architecture.kashmir = [
+    architecture.soul = [
         "Multilingual Search Interface",
         "FastAPI Request Processing",
         "SQLite FTS5 Candidate Retrieval",

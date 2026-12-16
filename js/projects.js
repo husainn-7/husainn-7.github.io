@@ -753,15 +753,15 @@ projects.push({
 });
 
     projects.push({
-    "id": "kashmir",
+    "id": "soul",
     "code": "006",
-    "name": "KASHMIR",
+    "name": "SOUL",
     "category": "Global Islamic Knowledge Hub",
     "filters": [
         "ai"
     ],
     "description": "An AI-assisted multilingual Islamic knowledge research platform combining semantic retrieval, source preservation and transparent scholarly attribution.",
-    "overview": "KASHMIR is a local-first research platform designed to make Prophetic narrations accessible across 15 target languages with varying coverage. It integrates six major Hadith collections, multilingual retrieval, local embedding-based reranking and comprehensive source provenance. The project is committed to remaining free forever, without advertisements or subscriptions.",
+    "overview": "SOUL is a local-first research platform designed to make Prophetic narrations accessible across 15 target languages with varying coverage. It integrates six major Hadith collections, multilingual retrieval, local embedding-based reranking and comprehensive source provenance. The project is committed to remaining free forever, without advertisements or subscriptions.",
     "cover": "cover.svg",
     "tags": [
         "Python",
@@ -814,7 +814,7 @@ projects.push({
         "cover.svg"
     ],
     "limitation": "Version v0.3.0-alpha is a research prototype. Independent scholarly verification and complete translation coverage have not been established. AI assists retrieval rather than generating religious content. Public religious corpus deployment remains blocked. The software release excludes religious datasets.",
-    "repository": "https://github.com/husainn-7/kashmir",
+    "repository": "https://github.com/husainn-7/soul",
     "mini": false
 });
 
