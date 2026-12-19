@@ -762,7 +762,7 @@ projects.push({
     ],
     "description": "An AI-assisted multilingual Islamic knowledge research platform combining semantic retrieval, source preservation and transparent scholarly attribution.",
     "overview": "SOUL is a local-first research platform designed to make Prophetic narrations accessible across 15 target languages with varying coverage. It integrates six major Hadith collections, multilingual retrieval, local embedding-based reranking and comprehensive source provenance. The project is committed to remaining free forever, without advertisements or subscriptions.",
-    "cover": "cover.svg",
+    "cover": "soul_home.webp",
     "tags": [
         "Python",
         "FastAPI",
@@ -811,7 +811,12 @@ projects.push({
         }
     ],
     "screenshots": [
-        "cover.svg"
+        "soul_home.webp",
+        "search_results.webp",
+        "arabic_and_english.webp",
+        "urdu_translation.webp",
+        "malay_translation.webp",
+        "grading_and_source_provenance.webp"
     ],
     "limitation": "Version v0.3.0-alpha is a research prototype. Independent scholarly verification and complete translation coverage have not been established. AI assists retrieval rather than generating religious content. Public religious corpus deployment remains blocked. The software release excludes religious datasets.",
     "repository": "https://github.com/husainn-7/soul",
