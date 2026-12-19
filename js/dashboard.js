@@ -13,7 +13,7 @@
     const projectRoutes = new Set(["projects", "mini-systems", "extra-work", "archive"]);
     const baseTitle = document.title;
     const titles = {
-        home: "Overview", projects: "Projects", "mini-systems": "Mini systems",
+        all: "Full portfolio", home: "Overview", projects: "Projects", "mini-systems": "Mini systems",
         "extra-work": "Earlier work", archive: "Web applications", research: "Research",
         arsenal: "Skills", identity: "About", timeline: "Experience", contact: "Contact"
     };
@@ -23,11 +23,11 @@
     }
     function currentView() {
         const hash = location.hash.slice(1);
-        return views.has(hash) ? hash : "home";
+        return hash === "all" || views.has(hash) ? hash : "home";
     }
     function showView(focusHeading = false) {
         const key = currentView();
-        for (const [id, section] of views) section.hidden = id !== key;
+        for (const [id, section] of views) section.hidden = key !== "all" && id !== key;
         for (const link of navLinks) {
             const active = link.hash === "#" + (projectRoutes.has(key) ? "projects" : key);
             link.classList.toggle("active", active);
@@ -37,7 +37,7 @@
         document.title = key === "home" ? baseTitle : titles[key] + " | Hussain Muntaha";
         closeMenu();
         if (focusHeading) {
-            const heading = views.get(key).querySelector("h1, h2");
+            const heading = views.get(key === "all" ? "home" : key).querySelector("h1, h2");
             if (heading) {
                 heading.setAttribute("tabindex", "-1");
                 heading.focus({preventScroll: true});

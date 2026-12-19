@@ -1,0 +1,153 @@
+.dashboard-page {
+  --gold:#ffad51; --gold-light:#ffc37c; --gold-dark:#927444;
+  --border:#30333a; --surface:#101317; --muted:#afb5bc;
+  --sidebar:210px; --dashboard-padding:clamp(18px,3vw,54px);
+}
+.dashboard-page .header {background:linear-gradient(165deg,#17191c,#090b0e 55%);border-color:#36312b}
+.dashboard-page .brand {color:var(--gold);gap:14px}
+.dashboard-page .brand-emblem {width:60px;filter:drop-shadow(0 0 11px #ff9c373d)}
+.dashboard-page .navigation a {display:flex;align-items:center;gap:13px;color:#c6cbd1}
+.dashboard-page .navigation a.active {background:linear-gradient(90deg,#382a18,#1c1b19);color:#ffe0a4}
+.dashboard-page .sidebar-links {display:flex}
+.dashboard-page .sidebar-links a {color:#d7dbe1}
+.dashboard-page .sidebar-links a[download] {color:var(--gold-light);font-weight:600}
+.dashboard-page .button {text-transform:uppercase;clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%)}
+.dashboard-page .button:focus-visible {outline-offset:-4px;outline-color:currentColor}
+.dashboard-page .button-primary {background:linear-gradient(105deg,#ffc16f,#ff992e)}
+.dashboard-page .dashboard-feature,.dashboard-page .dashboard-stats a,.dashboard-page .research-record,.dashboard-page .project-card,.dashboard-page .skill-panel,.dashboard-page .contact-links a,.dashboard-page .identity-panel,.dashboard-page .timeline-content,.dashboard-page .archive-card,.dashboard-page .extra-work-item {
+  background:linear-gradient(120deg,#191d23f5,#0c0f13fa);border:1px solid #363a41;box-shadow:inset 0 1px #ffffff08;
+}
+.dashboard-page .dashboard-stats a {border-left:2px solid var(--gold-dark);transition:border-color .2s}
+.dashboard-page .dashboard-stats a:hover,.dashboard-page .contact-links a:hover,.dashboard-page .project-card:hover,.dashboard-page .archive-card:hover {border-color:var(--gold)}
+.dashboard-page .dashboard-feature h2,.dashboard-page .research-record h3 {color:#f5f3ee}
+.dashboard-page .research-feature,.dashboard-page .research-record {border-top:2px solid var(--gold)}
+.dashboard-page .dashboard-feature p:not(.dashboard-kicker) {color:#bac0c9}
+.dashboard-page .dashboard-project-preview img {object-fit:contain}
+.dashboard-page .project-card,.dashboard-page .skill-panel,.dashboard-page .timeline-content {min-width:0;overflow-wrap:anywhere}
+@media(max-width:1050px) {
+  .dashboard-page {--sidebar:176px}
+  .dashboard-page .navigation-container {padding-inline:10px}
+  .dashboard-page .navigation a {gap:8px;padding-inline:9px}
+  .welcome-intro h1 {font-size:clamp(2.3rem,5vw,3.5rem)}
+}
+.dashboard-page .header {position:fixed;inset:0 auto 0 0;width:var(--sidebar);height:100dvh;overflow-y:auto;scrollbar-width:thin}
+.dashboard-page .navigation-container {flex-flow:column nowrap;align-items:stretch;justify-content:flex-start;min-height:100%;gap:16px}
+.dashboard-page .navigation,.dashboard-ready .navigation.open {display:flex;flex-flow:column nowrap;order:0;flex:0 0 auto;gap:3px;width:100%}
+.dashboard-page .sidebar-links {flex-direction:column;margin-top:auto;gap:0}
+.dashboard-page .sidebar-links a {display:flex;align-items:center;min-height:38px}
+.dashboard-ready .menu-toggle {display:none}
+.dashboard-page main,.dashboard-page:not(.dashboard-ready) main,.dashboard-page .footer {margin-left:var(--sidebar);padding-top:0;min-width:0}
+@media(max-height:740px) {
+  .dashboard-page .navigation-container {padding-block:12px;gap:10px}
+  .dashboard-page .navigation a {padding-block:8px}
+  .dashboard-page .brand {padding-bottom:10px}
+  .dashboard-page .sidebar-links {padding-top:8px}
+}
+@media(max-width:760px) {
+  .dashboard-page {--sidebar:146px;--dashboard-padding:14px}
+  .dashboard-page .header {border-right:1px solid #292b30}
+  .dashboard-page .navigation-container {padding:16px 6px}
+  .dashboard-page .brand {padding:4px 6px 16px;gap:7px;border-bottom:1px solid var(--border)}
+  .dashboard-page .brand-emblem {width:40px}
+  .dashboard-page .navigation a {font-size:.78rem;gap:6px;padding:11px 6px}
+  .dashboard-page .navigation a svg {width:15px;height:15px}
+  .dashboard-page .sidebar-links {padding:10px 6px 0}
+  .dashboard-page .sidebar-links a {font-size:.69rem}
+}
+@media(max-width:580px) {
+  .dashboard-page {--sidebar:84px;--dashboard-padding:10px}
+  .dashboard-page .navigation-container {padding:10px 3px;gap:10px}
+  .dashboard-page .brand,.dashboard-page .navigation a {flex-direction:column;justify-content:center;align-items:center}
+  .dashboard-page .brand {gap:3px;padding:4px 0 10px}
+  .dashboard-page .brand span {font-size:1rem}
+  .dashboard-page .navigation a {font-size:11px;letter-spacing:0;gap:4px;padding:8px 0;line-height:1.25}
+  .dashboard-page .navigation a svg {width:17px;height:17px}
+  .dashboard-page .sidebar-links {padding:5px 0 0}
+  .dashboard-page .sidebar-links a {font-size:11px;text-align:center;justify-content:center;white-space:normal;line-height:1.4;min-height:42px}
+  .dashboard-page main {overflow-wrap:anywhere}
+  .dashboard-page .dashboard-welcome {padding:22px 0}
+  .dashboard-page .welcome-intro h1 {font-size:clamp(31px,9vw,52px)}
+  .dashboard-page .dashboard-feature,.dashboard-page .dashboard-stats a {padding:10px}
+  .dashboard-page .dashboard-feature-grid,.dashboard-page .dashboard-project-preview {grid-template-columns:minmax(0,1fr)}
+  .dashboard-page .section-heading h2 {font-size:1.8rem}
+  .dashboard-page .project-toolbar {flex-wrap:wrap}
+  .dashboard-page .dashboard-tabs {flex-wrap:wrap}
+}
+.dashboard-page .dashboard-home {padding-block:0 24px}
+.console-bar {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:16px 0;font:500 10px/1.5 var(--mono);letter-spacing:.09em;color:#a9b4c1;text-transform:uppercase}
+.console-bar i {display:inline-block;width:7px;height:7px;border-radius:50%;background:#ffb45f;box-shadow:0 0 9px #ff9428;margin-right:7px}
+.console-bar b {color:#f1f6ff}
+.dashboard-page,.dashboard-page .background-glow {background:#000}
+.dashboard-page .background-grid {opacity:0}
+.dashboard-page .ambient-bat {
+  width:calc(106vw - var(--sidebar));top:clamp(205px,27vh,350px);right:-7vw;
+  transform:translateY(-50%);color:#aabacc;opacity:.075;filter:none;
+  mask-image:linear-gradient(110deg,transparent,#000 65%,#0008);
+}
+.dashboard-page .dashboard-welcome {display:block;background:transparent;border:0;padding:clamp(26px,4vw,60px) 0;min-height:0}
+.dashboard-page .dashboard-welcome::before {content:none}
+.welcome-intro {width:100%;max-width:680px}
+.welcome-intro h1 {font:700 clamp(64px,7.2vw,118px)/.87 var(--heading);letter-spacing:-.018em;text-transform:uppercase;margin:20px 0}
+.welcome-intro h1 span {display:block;color:#c2ccd8;background:linear-gradient(#f2f7ff,#8392a4);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.welcome-intro .welcome-subtitle {color:#ffb660;font-size:clamp(21px,1.9vw,30px)}
+.dashboard-page .welcome-description {font-size:.86rem;line-height:1.65;color:#d2dae2;max-width:48ch}
+.dashboard-page .welcome-actions .button {padding:10px 13px;letter-spacing:.03em}
+.dashboard-page .button-secondary {background:#0b1016dc;color:white;border-color:#536070}
+.dashboard-page .button-primary {color:#110c07}
+.dashboard-page .dashboard-stats {gap:0;border:1px solid #333c45;background:#10151b}
+.dashboard-page .dashboard-stats a {border:none;border-right:1px solid #303944;background:transparent}
+.dashboard-page .dashboard-stats a:hover {background:#202934}
+.dashboard-stats strong {color:#eef3fa}
+.dashboard-page .dashboard-feature {border-top:2px solid #596b82}
+.dashboard-page .research-feature {border-top-color:#ffa540}
+.dashboard-page .navigation a {border-radius:0}
+.dashboard-page .boot-screen {background:radial-gradient(ellipse at center,#283542,#080b10 60%)}
+.dashboard-page .boot-content .boot-emblem {color:#dce8f8;filter:drop-shadow(0 0 25px #8fc9ff50)}
+@media(max-width:1000px){
+  .welcome-intro {width:100%}
+}
+@media(max-width:760px){
+  .console-bar {font-size:9px;letter-spacing:.02em;padding:11px 0}
+  .dashboard-page .dashboard-welcome {padding:26px 0;min-height:0}
+  .welcome-intro {width:100%;max-width:none}
+  .welcome-intro h1 {font-size:clamp(44px,12vw,78px);margin:10px 0 16px}
+  .welcome-intro h1 span {display:inline}
+  .dashboard-page .welcome-actions .button {flex:1 1 auto}
+  .dashboard-page .dashboard-stats a {padding:14px}
+}
+@media(max-width:760px) {
+  .dashboard-page .ambient-bat {width:calc(120vw - var(--sidebar));top:170px;right:-12vw;opacity:.085}
+}
+
+/* Black surfaces throughout the dashboard. Keep artwork, type and status marks intact. */
+:root, body.dashboard-page {
+  --black:#000; --surface:#000; --surface-light:#000; --border:#292929;
+  background:#000;
+}
+body.dashboard-page :is(.header,.navigation,.navigation a,.sidebar-links,.boot-screen,
+  .intro-skip,.dashboard-stats,.dashboard-stats a,.dashboard-feature,
+  .dashboard-project-preview a,.dashboard-project-preview img,.dashboard-tabs a,
+  .identity-panel,.project-card,.project-visual,.project-code,.project-dialog,
+  .close-dialog,.dossier-metric,.dossier-cover,.dossier-screenshots a,
+  .skill-panel,.skill-tags span,.timeline-marker,.timeline-content,.archive-card,
+  .extra-work-item,.research-record,.research-record-stats,.contact-links a,.footer,
+  .button,.filter-button,.dossier-button) {
+  background:#000 !important;
+}
+body.dashboard-page :is(.header,.dashboard-stats,.dashboard-feature,.project-card,
+  .skill-panel,.identity-panel,.timeline-content,.archive-card,.research-record,
+  .contact-links a,.dashboard-stats a,.project-dialog,.extra-work-item) {
+  border-color:#292929; box-shadow:none;
+}
+body.dashboard-page :is(.button-primary,.filter-button.active,.navigation a.active,
+  .dashboard-tabs a[aria-current="page"],.intro-skip) {
+  border:1px solid var(--gold-dark);color:var(--gold-light);
+}
+body.dashboard-page .button {clip-path:none;border-radius:3px}
+body.dashboard-page .button-secondary {color:#eee;border-color:#404040}
+body.dashboard-page :is(.button,.filter-button,.dashboard-tabs a,.contact-links a,
+  .project-card,.dashboard-stats a,.intro-skip,.navigation a,.archive-card):is(:hover,:focus-visible) {
+  color:var(--gold-light);border-color:var(--gold);
+}
+body.dashboard-page .boot-content .boot-emblem {filter:none}
+body.dashboard-page .project-dialog::backdrop {background:#000}
